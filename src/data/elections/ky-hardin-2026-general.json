@@ -1,0 +1,2989 @@
+{
+  "id": "ky-hardin-2026-general",
+  "name": "Hardin County General Election 2026",
+  "state": "KY",
+  "date": "2026-11-03",
+  "type": "general",
+  "status": "draft",
+  "notes": "Real candidates on the Hardin County ballot. Research is a first draft gathered from news coverage, voter guides, campaign sites and voting records, and has not yet been reviewed.",
+  "areaHelp": "Your sample ballot from the Hardin County Clerk lists your State House district, magistrate district, school board district and city.",
+  "races": [
+    {
+      "id": "us-senate",
+      "office": "U.S. Senate",
+      "kind": "candidate",
+      "description": "A U.S. senator votes on federal laws, the federal budget, treaties, and presidential nominees such as judges and cabinet members, and serves a six-year term. Open seat: Mitch McConnell did not run again.",
+      "candidates": [
+        {
+          "id": "barr",
+          "name": "Andy Barr",
+          "party": "Republican",
+          "bio": "U.S. Representative for Kentucky's 6th Congressional District (Lexington area) since 2013; won the May 2026 Republican primary."
+        },
+        {
+          "id": "booker",
+          "name": "Charles Booker",
+          "party": "Democratic",
+          "website": "https://charlesbooker.org/issues/",
+          "bio": "Former Kentucky state representative from Louisville and the 2022 Democratic U.S. Senate nominee; won the May 2026 Democratic primary."
+        },
+        {
+          "id": "campbell",
+          "name": "Christopher Campbell",
+          "party": "Kentucky Party",
+          "bio": "Kentucky Party nominee and party executive committee member; former Kentucky National Guard member, union member and health care worker."
+        },
+        {
+          "id": "murphy",
+          "name": "Thomas Michael Murphy",
+          "party": "Independent (write-in)",
+          "bio": "Certified write-in candidate with no party affiliation; his name was not printed on the ballot.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No verifiable policy positions were found. He did not respond to the Courier Journal's candidate questionnaire, and no campaign website, interview or candidate survey turned up.",
+            "checked": [
+              "LINK nky race coverage and write-in explainer",
+              "Courier Journal voter guide",
+              "Kentucky Lantern voter guide",
+              "WBKO",
+              "Ballotpedia",
+              "Search for campaign website, interviews and social media"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "sen-single-payer",
+          "topic": "Health care",
+          "text": "The federal government should provide health insurance to everyone through a single public plan.",
+          "context": "This idea is often called \"Medicare for All.\" It would replace most private health insurance.",
+          "positions": {
+            "barr": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "In the Oct. 19, 2026 debate Barr opposed Medicare for All, saying it would raise government spending and prices and limit patients' choice of doctors.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/2026/10/20/iran-gas-ai-barr-and-booker-spar-in-the-only-tv-debate-for-kentucky-senate-this-year/",
+                  "title": "Iran, gas, AI: Barr and Booker spar in the only TV debate for Kentucky Senate this year (Kentucky Lantern)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://www.wkyt.com/2026/10/20/what-barr-booker-had-say-their-faceoff-issues/",
+                  "title": "What Barr and Booker had to say in their faceoff on the issues (WKYT)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Supports Medicare for All and calls health care a human right; defended the plan in the debate.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/2026/10/20/iran-gas-ai-barr-and-booker-spar-in-the-only-tv-debate-for-kentucky-senate-this-year/",
+                  "title": "Iran, gas, AI: Barr and Booker spar in the only TV debate for Kentucky Senate this year (Kentucky Lantern)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://www.wkyt.com/2026/10/20/what-barr-booker-had-say-their-faceoff-issues/",
+                  "title": "What Barr and Booker had to say in their faceoff on the issues (WKYT)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Calls universal health care his main policy and supports Medicare for All; in a questionnaire chose government-funded health care for all with no private option.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/voter-guides/contests/2026-general-u-s-senate/",
+                  "title": "U.S. Senate - Kentucky Lantern 2026 General Election Voter Guide",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://linknky.com/elections/2026/10/14/kentucky-us-senate-race-mcconnell-booker-barr-campbell-murphy/",
+                  "title": "With McConnell retiring, four candidates vie for Kentucky's open U.S. Senate seat (LINK nky)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://ivoterguide.com/candidate/93635",
+                  "title": "Voter Guide Profile: Christopher Campbell (iVoterGuide)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-medicaid-2025",
+          "topic": "Medicaid",
+          "text": "The Medicaid changes in the 2025 federal budget law should stay in place.",
+          "context": "The 2025 budget law cuts projected federal Medicaid spending by about $1 trillion over ten years, adds work requirements for some adults, and creates a $50 billion rural health fund.",
+          "positions": {
+            "barr": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Voted for the 2025 law and defends its Medicaid changes as making the program more sustainable; says adults able to work should \"graduate out of Medicaid.\"",
+              "sources": [
+                {
+                  "url": "https://spectrumnews1.com/ky/louisville/news/2025/08/19/barr-one-big-beautiful-bill",
+                  "title": "Rep. Andy Barr touts One Big Beautiful Bill (Spectrum News 1)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://spectrumnews1.com/ky/louisville/news/2026/08/28/barr-beshear-medicaid-hospitals",
+                  "title": "Beshear, Barr feud over impact of 'Big, Beautiful Bill' (Spectrum News 1)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Criticizes the nearly $1 trillion in Medicaid cuts and says they threaten rural hospitals.",
+              "sources": [
+                {
+                  "url": "https://www.wkyt.com/2026/10/20/what-barr-booker-had-say-their-faceoff-issues/",
+                  "title": "What Barr and Booker had to say in their faceoff on the issues (WKYT)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": null,
+              "summary": "No statement on the 2025 Medicaid changes found. His support for single-payer health care was not counted as a position on this law.",
+              "sources": []
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-tariffs",
+          "topic": "Trade",
+          "text": "The broad tariffs on imported goods put in place since 2025 should stay in place.",
+          "positions": {
+            "barr": {
+              "stance": 1,
+              "confidence": "high",
+              "summary": "Defended the tariffs in the debate as leverage to open new markets and build manufacturing in Kentucky.",
+              "sources": [
+                {
+                  "url": "https://www.wkyt.com/2026/10/20/factcheck-barr-booker-spar-over-tariffs-bourbon-ahead-kentucky-senate-race/",
+                  "title": "FactCheck: Barr, Booker spar over tariffs, bourbon ahead of Kentucky Senate race (WKYT)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Called the tariffs a tax on working people that hurts bourbon makers and farmers, and has called for ending them.",
+              "sources": [
+                {
+                  "url": "https://www.wkyt.com/2026/10/20/factcheck-barr-booker-spar-over-tariffs-bourbon-ahead-kentucky-senate-race/",
+                  "title": "FactCheck: Barr, Booker spar over tariffs, bourbon ahead of Kentucky Senate race (WKYT)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "Says presidents have had too much freedom from Congress to impose tariffs and wants to rein in the executive branch; did not comment on the tariffs themselves.",
+              "sources": [
+                {
+                  "url": "https://linknky.com/elections/2026/10/14/kentucky-us-senate-race-mcconnell-booker-barr-campbell-murphy/",
+                  "title": "With McConnell retiring, four candidates vie for Kentucky's open U.S. Senate seat (LINK nky)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-immigration-enforcement",
+          "topic": "Immigration",
+          "text": "Congress should increase funding for federal immigration enforcement, including ICE.",
+          "positions": {
+            "barr": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Highlights his vote to triple ICE funding and his endorsement from the National Border Patrol Council; called abolishing ICE \"dangerous.\"",
+              "sources": [
+                {
+                  "url": "https://www.wkyt.com/2026/10/23/wkyt-factcheck-barr-booker-clash-over-ice-claims/",
+                  "title": "WKYT FactCheck: Barr, Booker clash over ICE claims",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": -2,
+              "confidence": "medium",
+              "summary": "Called during the campaign for abolishing ICE and replacing it with a different enforcement system; in the Oct. 19 debate he did not directly say whether he still wants it abolished.",
+              "sources": [
+                {
+                  "url": "https://www.wkyt.com/2026/10/23/wkyt-factcheck-barr-booker-clash-over-ice-claims/",
+                  "title": "WKYT FactCheck: Barr, Booker clash over ICE claims",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://www.whas11.com/article/news/local/andy-barr-talks-term-limits-charles-booker-shifts-tone-on-ice-in-debate-us-senate/417-f12cfb63-be6d-4f3f-845f-fee3f3416ed2",
+                  "title": "Andy Barr talks term limits, Charles Booker shifts tone on ICE in debate (WHAS11)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "Said in a voter-guide questionnaire that he supports sanctuary cities; no statement on ICE funding found.",
+              "sources": [
+                {
+                  "url": "https://ivoterguide.com/candidate/93635",
+                  "title": "Voter Guide Profile: Christopher Campbell (iVoterGuide)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-tax-cuts",
+          "topic": "Taxes",
+          "text": "The federal income tax cuts extended in 2025 should stay in place for all income levels, including the highest earners.",
+          "context": "The 2025 budget law made the 2017 income tax cuts permanent.",
+          "positions": {
+            "barr": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Voted for the 2025 law that made the 2017 tax cuts permanent and promotes it.",
+              "sources": [
+                {
+                  "url": "https://spectrumnews1.com/ky/louisville/news/2025/08/19/barr-one-big-beautiful-bill",
+                  "title": "Rep. Andy Barr touts One Big Beautiful Bill (Spectrum News 1)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": -2,
+              "confidence": "medium",
+              "summary": "Platform calls for a wealth tax, taxing capital gains like wages, and closing loopholes for corporations and billionaires; no explicit statement on repealing the 2025 extension found.",
+              "sources": [
+                {
+                  "url": "https://charlesbooker.org/issues/",
+                  "title": "Issues - Charles Booker For U.S. Senate 2026",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": null,
+              "summary": "No position on taxes found.",
+              "sources": []
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-abortion-law",
+          "topic": "Abortion",
+          "text": "Congress should pass a law protecting access to abortion nationwide.",
+          "positions": {
+            "barr": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Describes himself as pro-life, is endorsed by Kentucky Right to Life with a 100% rating, and voted to keep the ban on federal funding for abortion.",
+              "sources": [
+                {
+                  "url": "https://kyrighttolife.org/wp-content/uploads/2026/04/KENTUCKY-RIGHT-TO-LIFE-VOTER-GUIDE-2026-PRIMARY-Election-PAC-ALERT.pdf",
+                  "title": "Kentucky Right to Life Voter Guide, 2026 Primary",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Platform pledges to restore and protect abortion rights and repeal the ban on federal funding for abortion.",
+              "sources": [
+                {
+                  "url": "https://charlesbooker.org/issues/",
+                  "title": "Issues - Charles Booker For U.S. Senate 2026",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "Supports abortion access according to the Kentucky Lantern, citing his campaign website; no statement specifically about a federal law found.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/voter-guides/contests/2026-general-u-s-senate/",
+                  "title": "U.S. Senate - Kentucky Lantern 2026 General Election Voter Guide",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen-iran-war-powers",
+          "topic": "Foreign policy",
+          "text": "Congress should vote to end U.S. military action against Iran.",
+          "context": "In September 2026 the U.S. House voted down a war powers resolution that would have ended U.S. military action in Iran.",
+          "positions": {
+            "barr": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Voted against the September 2026 House war powers resolution and called the military action a success in the debate.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/2026/10/20/iran-gas-ai-barr-and-booker-spar-in-the-only-tv-debate-for-kentucky-senate-this-year/",
+                  "title": "Iran, gas, AI: Barr and Booker spar in the only TV debate for Kentucky Senate this year (Kentucky Lantern)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "booker": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Called the war a costly mistake and said \"Congress must act\"; ending it is part of his platform.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/2026/10/20/iran-gas-ai-barr-and-booker-spar-in-the-only-tv-debate-for-kentucky-senate-this-year/",
+                  "title": "Iran, gas, AI: Barr and Booker spar in the only TV debate for Kentucky Senate this year (Kentucky Lantern)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "campbell": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Runs on an anti-war platform; wants to stop presidents from waging war without Congress and cut funding for what he calls the \"forever war machine.\" No Iran-specific statement found.",
+              "sources": [
+                {
+                  "url": "https://linknky.com/elections/2026/10/14/kentucky-us-senate-race-mcconnell-booker-barr-campbell-murphy/",
+                  "title": "With McConnell retiring, four candidates vie for Kentucky's open U.S. Senate seat (LINK nky)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "murphy": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "us-house-2",
+      "office": "U.S. House, 2nd District",
+      "kind": "candidate",
+      "description": "A U.S. representative votes on federal laws and the federal budget and serves a two-year term. The 2nd District includes Hardin County.",
+      "candidates": [
+        {
+          "id": "guthrie",
+          "name": "S. Brett Guthrie",
+          "party": "Republican",
+          "incumbent": true,
+          "website": "https://guthrie.house.gov/",
+          "bio": "Has represented the 2nd District since 2009; chairs the House Energy and Commerce Committee."
+        },
+        {
+          "id": "wingfield",
+          "name": "Megan Wingfield",
+          "party": "Democratic",
+          "website": "https://www.wingfieldforcongress.com/",
+          "bio": "Auto mechanic, caregiver and community activist from Bowling Green; won the May 2026 Democratic primary."
+        },
+        {
+          "id": "loecken",
+          "name": "Thomas A. Loecken",
+          "party": "Independent",
+          "bio": "Independent who also ran for this seat in 2018 (about 2% of the vote). A Facebook account cited by the Kentucky Lantern describes him as a retired civil service worker who owns a farm.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Very little public record. His listed priorities are affordable health care, protecting women's rights, defending voting rights, upgrading infrastructure, supporting farmers and acting against robocalls, but he has given few specifics. He did not respond to the Courier Journal questionnaire, has no campaign website, and reported raising no money.",
+            "checked": [
+              "Kentucky Lantern voter guide",
+              "Green River Media election center",
+              "Courier Journal candidate roundup",
+              "Ballotpedia",
+              "Vote Smart (2018)",
+              "iVoterGuide 2018 and 2026",
+              "2018 Advocate-Messenger candidate comparison",
+              "Local news and forum coverage"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "house2-medicaid-cuts",
+          "topic": "Medicaid",
+          "text": "Congress should reverse the reductions in federal Medicaid spending that it passed in 2025.",
+          "context": "The 2025 budget law reduced projected federal Medicaid spending and added work or community-service requirements for some adults.",
+          "positions": {
+            "guthrie": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "As Energy and Commerce chairman he wrote the Medicaid section of the 2025 law and voted for it. He says the changes target waste and protect coverage for the most vulnerable, and disputes calling them cuts.",
+              "sources": [
+                {
+                  "url": "https://energycommerce.house.gov/posts/chairman-guthrie-celebrates-house-passage-of-one-big-beautiful-reconciliation-bill",
+                  "title": "Chairman Guthrie Celebrates House Passage of Reconciliation Bill (House Energy & Commerce)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://www.lpm.org/news/2025-07-03/trump-megabill-to-cut-medicaid-grow-deficit-two-kentucky-house-members-oppose",
+                  "title": "Trump megabill to cut Medicaid, grow deficit (Louisville Public Media)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Has said the Medicaid cuts put more than 200,000 Kentuckians at risk of losing coverage and that rural hospitals need protecting; no explicit call for repeal found.",
+              "sources": [
+                {
+                  "url": "https://snapcoalition.org/initiatives/stance-on-science/states/ky",
+                  "title": "Kentucky Stance on Science (Scientist Network for Advancing Policy)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://bluelusionalpodcast.substack.com/p/grassroots-candidate-interview-megan",
+                  "title": "Grassroots Candidate Interview: Megan Wingfield (podcast)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "Lists \"affordable healthcare\" as a priority, but nothing found addresses Medicaid or the 2025 law.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "house2-universal-coverage",
+          "topic": "Health care",
+          "text": "The federal government should guarantee health insurance coverage for every American.",
+          "positions": {
+            "guthrie": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "Voted for and helped write the 2017 bill to repeal and replace the Affordable Care Act, describing it as a move to a market-based system; no direct statement on universal coverage found.",
+              "sources": [
+                {
+                  "url": "https://insurancenewsnet.com/oarticle/rep-guthrie-votes-to-repeal-replace-obamacare-2",
+                  "title": "Rep. Guthrie Votes to Repeal, Replace Obamacare (InsuranceNewsNet)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Has said \"I support universal health care\" and calls health care a human right.",
+              "sources": [
+                {
+                  "url": "https://bluelusionalpodcast.substack.com/p/grassroots-candidate-interview-megan",
+                  "title": "Grassroots Candidate Interview: Megan Wingfield (podcast)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://www.wingfieldforcongress.com/platform-values",
+                  "title": "Platform Values (Wingfield for Congress)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "Lists \"affordable healthcare\" as a priority without saying whether he supports guaranteed coverage.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "house2-abortion-limits",
+          "topic": "Abortion",
+          "text": "Congress should pass nationwide limits on abortion.",
+          "context": "Since 2022, states have set most abortion law. Congress has considered bills both to restrict abortion nationally and to protect access nationally.",
+          "positions": {
+            "guthrie": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Voted for a proposed national ban on abortion after 20 weeks (with exceptions), according to a compiled voting record.",
+              "sources": [
+                {
+                  "url": "https://ontheissues.org/House/Brett_Guthrie_Abortion.htm",
+                  "title": "Brett Guthrie on Abortion (OnTheIssues)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": -2,
+              "confidence": "medium",
+              "summary": "Campaign platform pledges to \"protect reproductive freedom and the right to choose.\"",
+              "sources": [
+                {
+                  "url": "https://www.wingfieldforcongress.com/platform-values",
+                  "title": "Platform Values (Wingfield for Congress)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "Lists \"protecting women's rights\" without saying what that means for abortion.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "house2-minimum-wage",
+          "topic": "Wages",
+          "text": "Congress should raise the federal minimum wage.",
+          "context": "The federal minimum wage has been $7.25 an hour since 2009.",
+          "positions": {
+            "guthrie": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "Voted against the 2019 bill to raise the federal minimum wage to $15 by 2024; no statement on smaller increases found.",
+              "sources": [
+                {
+                  "url": "https://clerk.house.gov/evs/2019/roll496",
+                  "title": "Roll Call 496, H.R. 582 (House Clerk, 2019)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Platform calls for raising the federal minimum wage toward a living wage.",
+              "sources": [
+                {
+                  "url": "https://www.wingfieldforcongress.com/platform-values",
+                  "title": "Platform Values (Wingfield for Congress)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "loecken": {
+              "stance": 1,
+              "confidence": "low",
+              "summary": "In his 2018 run he named raising the minimum wage as an example of unmet needs; no amount and no 2026 statement found.",
+              "sources": [
+                {
+                  "url": "https://amnews.com/2018/11/02/candidate-comparison-guthrie-faces-two-challengers-for-kentuckys-2nd-district/",
+                  "title": "Candidate comparison: Guthrie faces two challengers (Advocate-Messenger, 2018)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "house2-taxes-high-earners",
+          "topic": "Taxes",
+          "text": "Corporations and the highest-income Americans should pay more in federal taxes.",
+          "context": "The 2017 tax law cut corporate and individual rates. The 2025 budget law made the individual cuts permanent.",
+          "positions": {
+            "guthrie": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "Voted for the 2025 law extending the 2017 tax cuts; no statement specifically about rates for corporations or high earners found.",
+              "sources": [
+                {
+                  "url": "https://www.lpm.org/news/2025-07-03/trump-megabill-to-cut-medicaid-grow-deficit-two-kentucky-house-members-oppose",
+                  "title": "Trump megabill to cut Medicaid, grow deficit (Louisville Public Media)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Platform supports \"tax equity,\" with corporations and the very wealthy paying more.",
+              "sources": [
+                {
+                  "url": "https://www.wingfieldforcongress.com/platform-values",
+                  "title": "Platform Values (Wingfield for Congress)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "A voter-guide snippet mentioned this topic but did not show his answer; needs a direct check of his iVoterGuide profile.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "house2-balanced-budget",
+          "topic": "Federal spending",
+          "text": "The U.S. Constitution should be amended to require a balanced federal budget.",
+          "positions": {
+            "guthrie": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Cosponsored and voted for the 2018 balanced budget amendment, which fell short of the two-thirds needed.",
+              "sources": [
+                {
+                  "url": "https://clerk.house.gov/evs/2018/roll138",
+                  "title": "Roll Call 138 (House Clerk, 2018)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://legiscan.com/US/bill/HJR2/2017",
+                  "title": "H.J.Res. 2, 115th Congress (LegiScan)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": null,
+              "summary": "No position found in her platform, voter guides or news coverage.",
+              "sources": []
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "A voter-guide snippet suggested support in 2018 but could not be confirmed; needs a direct check.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "house2-immigrant-detention",
+          "topic": "Immigration",
+          "text": "Immigrants who are in the country illegally and are charged with theft or a violent crime should be held in federal custody.",
+          "context": "This is the core of the Laken Riley Act, signed into law in January 2025.",
+          "positions": {
+            "guthrie": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Voted yes on final House passage of the Laken Riley Act on January 22, 2025.",
+              "sources": [
+                {
+                  "url": "https://clerk.house.gov/evs/2025/roll023",
+                  "title": "Roll Call 23, S. 5 (House Clerk, 2025)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "wingfield": {
+              "stance": null,
+              "summary": "No position found; her campaign materials did not address immigration.",
+              "sources": []
+            },
+            "loecken": {
+              "stance": null,
+              "summary": "No verifiable position found.",
+              "sources": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-senate-10",
+      "office": "Kentucky Senate, District 10",
+      "kind": "candidate",
+      "description": "A state senator serves a four-year term and votes on Kentucky's laws, taxes and the two-year state budget.",
+      "candidates": [
+        {
+          "id": "deneen",
+          "name": "Matt Deneen",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Republican from Elizabethtown; has represented Senate District 10 since January 2023. Listed as a retired educator.",
+          "sources": [
+            {
+              "url": "https://ballotpedia.org/Matthew_Deneen",
+              "title": "Matthew Deneen (Ballotpedia)",
+              "accessed": "2026-11-28"
+            },
+            {
+              "url": "https://apps.legislature.ky.gov/Legislators/subs/Sen-10.html",
+              "title": "Senate District 10 (Kentucky Legislature)",
+              "accessed": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "id": "gatrost",
+          "name": "Christopher \"Chris\" Gatrost",
+          "party": "Democratic",
+          "bio": "Warehouse worker running for office for the first time; unopposed in the Democratic primary.",
+          "sources": [
+            {
+              "url": "https://www.yahoo.com/news/politics/articles/meet-louisville-area-candidates-kentucky-090145903.html",
+              "title": "Meet Louisville-area candidates for Kentucky Senate in 2026 (Courier Journal via Yahoo)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No campaign website found. In a Courier Journal Q&A he proposed statewide limits on weather-related utility shut-offs and more energy-relief funding. A candidate profile says he supports decriminalizing homelessness, \"housing first\" programs and abortion access. No positions found on school funding, the income tax or DEI.",
+            "checked": [
+              "Campaign website (none found)",
+              "Courier Journal candidate Q&A",
+              "Branch candidate profile",
+              "Commonwealth Policy Center guide (unreadable)",
+              "iVoterGuide",
+              "News-Enterprise",
+              "Vote411",
+              "Ballotpedia"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "sen10-school-choice",
+          "topic": "School choice",
+          "text": "The state should use public money or tax credits to help families pay for private school.",
+          "context": "In 2024 Kentucky voters rejected Amendment 2, which would have let the legislature fund private and charter schools. In 2026 the legislature opted Kentucky into a federal tax-credit scholarship program over the governor's veto.",
+          "positions": {
+            "deneen": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "Recorded as voting yes on the March 2026 Senate override of the veto of HB 1, opting Kentucky into the federal tax-credit scholarship program. Needs checking against the official roll call.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/record/26RS/hb1/vote_history.pdf",
+                  "title": "2026 RS HB 1 vote history (Kentucky Legislature)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "gatrost": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen10-dei",
+          "topic": "DEI at public universities",
+          "text": "Public colleges and universities in Kentucky should be allowed to have diversity, equity and inclusion (DEI) offices.",
+          "context": "2025 HB 4 banned DEI offices at public colleges and universities. It became law over the governor's veto.",
+          "positions": {
+            "deneen": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Voted yes on 2025 HB 4, which banned DEI offices, and yes on the veto override.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/record/25RS/hb4/vote_history.pdf",
+                  "title": "2025 RS HB 4 vote history (Kentucky Legislature)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "gatrost": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen10-income-tax",
+          "topic": "State income tax",
+          "text": "Kentucky should keep lowering the state income tax until it is gone.",
+          "context": "A 2022 law lowers the rate step by step toward zero when budget conditions are met. The rate is 3.5% for 2026.",
+          "positions": {
+            "deneen": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "Listed among the yes votes on 2025 HB 1, which cut the rate to 3.5%. No direct statement on eliminating the tax found.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/RECORD/25rs/hb1/vote_history.pdf",
+                  "title": "2025 RS HB 1 vote history (Kentucky Legislature)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://lpm.org/news/2025-02-04/kentucky-senate-passes-tax-cut-bill-sends-to-beshear",
+                  "title": "Kentucky Senate passes tax cut bill (Louisville Public Media)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "gatrost": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sen10-abortion-exceptions",
+          "topic": "Abortion",
+          "text": "Kentucky's abortion law should allow abortion in cases of rape or incest.",
+          "context": "Kentucky bans most abortions. Current law has no exception for rape or incest.",
+          "positions": {
+            "deneen": {
+              "stance": -1,
+              "confidence": "low",
+              "summary": "His 2026 voter-guide questionnaire appears to say abortion should be allowed only in a medical emergency; rape and incest were not asked directly.",
+              "sources": [
+                {
+                  "url": "https://ivoterguide.com/candidate/60748/race/24311/election/1358",
+                  "title": "Matt Deneen questionnaire (iVoterGuide)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "gatrost": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "A candidate profile says he supports abortion access; no statement specifically on rape or incest exceptions found.",
+              "sources": [
+                {
+                  "url": "https://branch.vote/races/2026-kentucky-primary-election-ky-state-state-senator-ky-state-senate-10-d/candidates/christopher-gatrost",
+                  "title": "Christopher Gatrost platform (Branch)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sen10-camping",
+          "topic": "Homelessness",
+          "text": "Camping or sleeping in public places should be a crime under state law.",
+          "context": "2024 HB 5 (the \"Safer Kentucky Act\") made unlawful camping in public places an offense.",
+          "positions": {
+            "deneen": {
+              "stance": null,
+              "summary": "His vote on the 2024 law creating this offense could not be confirmed.",
+              "sources": []
+            },
+            "gatrost": {
+              "stance": -2,
+              "confidence": "medium",
+              "summary": "A candidate profile says he would work to decriminalize homelessness and set up \"housing first\" facilities.",
+              "sources": [
+                {
+                  "url": "https://branch.vote/races/2026-kentucky-primary-election-ky-state-state-senator-ky-state-senate-10-d/candidates/christopher-gatrost",
+                  "title": "Christopher Gatrost platform (Branch)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sen10-utility-shutoffs",
+          "topic": "Utility costs",
+          "text": "State law should stop utilities from shutting off power or heat for unpaid bills during extreme weather.",
+          "positions": {
+            "deneen": {
+              "stance": null,
+              "summary": "No public statement or vote found.",
+              "sources": []
+            },
+            "gatrost": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Said he would like to introduce statewide weather shut-off rules, along with more energy-relief funding.",
+              "sources": [
+                {
+                  "url": "https://www.yahoo.com/news/politics/articles/meet-louisville-area-candidates-kentucky-090145903.html",
+                  "title": "Meet Louisville-area candidates for Kentucky Senate in 2026 (Courier Journal via Yahoo)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-house-10",
+      "office": "Kentucky House, District 10",
+      "kind": "candidate",
+      "area": {
+        "type": "State House district",
+        "name": "District 10"
+      },
+      "description": "A state representative serves a two-year term and votes on Kentucky's laws, taxes and the two-year state budget.",
+      "candidates": [
+        {
+          "id": "calloway",
+          "name": "Josh Calloway",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Republican from Irvington; has represented District 10 (Breckinridge County and part of Hardin County) since 2021.",
+          "sources": [
+            {
+              "url": "https://apps.legislature.ky.gov/Legislators/subs/House-010.html",
+              "title": "House District 10 (Kentucky Legislature)",
+              "accessed": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "id": "whipple",
+          "name": "John B. Whipple",
+          "party": "Democratic",
+          "website": "https://www.whipple.run/",
+          "bio": "Veteran and retired teacher who says he worked 14 years in the state energy office; ran against Calloway in 2022 and 2024.",
+          "sources": [
+            {
+              "url": "https://ballotpedia.org/John_Whipple",
+              "title": "John Whipple (Ballotpedia)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His campaign says he is running to protect public education, defend women's health and LGBTQ rights, and fully fund schools. In a 2022 survey he proposed stipends for STEM teachers and more tuition aid. Past endorsements include Planned Parenthood's Kentucky advocacy arm and the Kentucky Education Association's PAC. No answers found on private-school funding or DEI.",
+            "checked": [
+              "Campaign website",
+              "Kentucky Academy of Science 2022 survey",
+              "Vote Smart",
+              "Ballotpedia",
+              "Hardin Local interview (content not searchable)",
+              "Breckinridge Herald-News",
+              "Vote411 / News-Enterprise"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "hd10-school-choice",
+          "topic": "School choice",
+          "text": "The state should use public money or tax credits to help families pay for private school.",
+          "context": "In 2024 Kentucky voters rejected Amendment 2, which would have let the legislature fund private and charter schools. In 2026 the legislature opted Kentucky into a federal tax-credit scholarship program over the governor's veto.",
+          "positions": {
+            "calloway": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Sponsored proposed constitutional amendments in 2023 and 2024 that would let the state pay for students' education outside public schools.",
+              "sources": [
+                {
+                  "url": "https://kentuckylantern.com/2023/03/14/house-committee-oks-2024-vote-on-school-choice-constitutional-amendment/",
+                  "title": "House committee OKs 2024 vote on school choice constitutional amendment (Kentucky Lantern)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "whipple": {
+              "stance": null,
+              "summary": "Says he will \"protect public education\"; no statement specifically on private-school funding found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "hd10-dei",
+          "topic": "DEI at public universities",
+          "text": "Kentucky's ban on diversity, equity and inclusion (DEI) offices at public colleges should stay in place.",
+          "context": "2025 HB 4 banned DEI offices at public colleges and universities. It became law over the governor's veto.",
+          "positions": {
+            "calloway": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Voted yes on 2025 HB 4 when it passed the House 81-18.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/record/25RS/hb4/vote_history.pdf",
+                  "title": "2025 RS HB 4 vote history (Kentucky Legislature)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://legiscan.com/KY/rollcall/HB4/id/1506717",
+                  "title": "Roll call: KY HB 4, 2025 (LegiScan)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "whipple": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "hd10-abortion-exceptions",
+          "topic": "Abortion",
+          "text": "Kentucky's abortion law should allow abortion in cases of rape or incest.",
+          "context": "Kentucky bans most abortions. Current law has no exception for rape or incest.",
+          "positions": {
+            "calloway": {
+              "stance": -2,
+              "confidence": "low",
+              "summary": "Co-sponsored 2025 HB 523 and proposed 2026 HB 690, which would allow homicide charges for abortion. Neither bill addresses rape or incest exceptions directly.",
+              "sources": [
+                {
+                  "url": "https://www.wuky.org/wuky-news/2025-02-14/kentucky-women-who-obtain-abortions-could-be-prosecuted-under-newly-filed-bill",
+                  "title": "Kentucky women who obtain abortions could be prosecuted under newly filed bill (WUKY)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "whipple": {
+              "stance": 1,
+              "confidence": "low",
+              "summary": "Says he will \"defend women's health\" and was endorsed by Planned Parenthood's Kentucky advocacy arm; no statement on rape or incest exceptions found.",
+              "sources": [
+                {
+                  "url": "https://www.whipple.run/",
+                  "title": "The 10th District Project (Whipple campaign)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "hd10-school-funding",
+          "topic": "Public school funding",
+          "text": "The state should spend more on public schools and teacher pay.",
+          "positions": {
+            "calloway": {
+              "stance": null,
+              "summary": "No public statement or identifiable vote found.",
+              "sources": []
+            },
+            "whipple": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Calls for fully funded schools and proposed STEM teacher stipends in 2022.",
+              "sources": [
+                {
+                  "url": "https://www.whipple.run/",
+                  "title": "The 10th District Project (Whipple campaign)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://kyscience.org/2022_candidate_surveys.php",
+                  "title": "2022 Candidate Surveys (Kentucky Academy of Science)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-house-18",
+      "office": "Kentucky House, District 18",
+      "kind": "candidate",
+      "description": "A state representative votes on Kentucky laws and the state budget. Uncontested.",
+      "area": {
+        "type": "State House district",
+        "name": "District 18"
+      },
+      "candidates": [
+        {
+          "id": "heavrin",
+          "name": "Samara Heavrin",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Incumbent state representative."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "ky-house-25",
+      "office": "Kentucky House, District 25",
+      "kind": "candidate",
+      "area": {
+        "type": "State House district",
+        "name": "District 25"
+      },
+      "description": "A state representative serves a two-year term and votes on Kentucky's laws, taxes and the two-year state budget.",
+      "candidates": [
+        {
+          "id": "bratcher",
+          "name": "Steve Bratcher",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Republican from Elizabethtown; has represented District 25 since 2023. Directs technical training at Elizabethtown Community and Technical College.",
+          "sources": [
+            {
+              "url": "https://apps.legislature.ky.gov/Legislators/subs/House-025.html",
+              "title": "House District 25 (Kentucky Legislature)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Coverage describes a focus on education and workforce training; in 2022 he named infrastructure, inflation and tax relief as top issues. His individual votes on the 2024 school choice amendment and 2026 HB 1 could not be confirmed. No statements found on abortion exceptions or teacher pay.",
+            "checked": [
+              "Vote411 profile",
+              "Freedom Voter Guide survey",
+              "News-Enterprise 2022 coverage",
+              "Branch",
+              "Kentucky Legislature vote histories"
+            ]
+          }
+        },
+        {
+          "id": "smith",
+          "name": "Cherlyn Evette Smith",
+          "party": "Democratic",
+          "bio": "Information technology consultant and technical writer; ran for Elizabethtown City Council in 2022 and this seat in 2024.",
+          "sources": [
+            {
+              "url": "https://ballotpedia.org/Cherlyn_Smith",
+              "title": "Cherlyn Smith (Ballotpedia)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Candidate profiles highlight reproductive freedom, women's rights, more public education funding, better teacher pay and improved school facilities. No statements found on private-school funding or DEI.",
+            "checked": [
+              "BallotReady",
+              "Branch",
+              "Ballotpedia 2024 survey",
+              "Vote411",
+              "News-Enterprise"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "hd25-school-choice",
+          "topic": "School choice",
+          "text": "The state should use public money or tax credits to help families pay for private school.",
+          "context": "In 2024 Kentucky voters rejected Amendment 2, which would have let the legislature fund private and charter schools. In 2026 the legislature opted Kentucky into a federal tax-credit scholarship program over the governor's veto.",
+          "positions": {
+            "bratcher": {
+              "stance": 1,
+              "confidence": "low",
+              "summary": "An advocacy-group voter guide survey appears to mark him as supporting tax credits or vouchers for private schools, but the table was hard to read.",
+              "sources": [
+                {
+                  "url": "https://freedomvoterguide.com/candidates/steve-bratcher/",
+                  "title": "Steve Bratcher (Freedom Voter Guide)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "smith": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "hd25-dei",
+          "topic": "DEI at public universities",
+          "text": "Kentucky's ban on diversity, equity and inclusion (DEI) offices at public colleges should stay in place.",
+          "context": "2025 HB 4 banned DEI offices at public colleges and universities. It became law over the governor's veto.",
+          "positions": {
+            "bratcher": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Voted yes on 2025 HB 4 when it passed the House 81-18.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/record/25RS/hb4/vote_history.pdf",
+                  "title": "2025 RS HB 4 vote history (Kentucky Legislature)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://legiscan.com/KY/rollcall/HB4/id/1506717",
+                  "title": "Roll call: KY HB 4, 2025 (LegiScan)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "smith": {
+              "stance": null,
+              "summary": "No public statement found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "hd25-abortion-exceptions",
+          "topic": "Abortion",
+          "text": "Kentucky's abortion law should allow abortion in cases of rape or incest.",
+          "context": "Kentucky bans most abortions. Current law has no exception for rape or incest.",
+          "positions": {
+            "bratcher": {
+              "stance": null,
+              "summary": "No public statement or vote found.",
+              "sources": []
+            },
+            "smith": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Lists reproductive freedom and women's rights as focus areas; no statement specifically on rape or incest exceptions found.",
+              "sources": [
+                {
+                  "url": "https://www.ballotready.org/people/cherlyn-smith",
+                  "title": "Cherlyn Evette Smith (BallotReady)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "hd25-school-funding",
+          "topic": "Public school funding",
+          "text": "The state should spend more on public schools and teacher pay.",
+          "positions": {
+            "bratcher": {
+              "stance": null,
+              "summary": "Emphasizes education and workforce training; no statement on overall school funding or teacher pay found.",
+              "sources": []
+            },
+            "smith": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Supports more public education funding, better teacher pay and improved school facilities.",
+              "sources": [
+                {
+                  "url": "https://branch.vote/races/2026-kentucky-primary-election-ky-state-state-representative-ky-state-house-25-d/candidates/cherlyn-smith",
+                  "title": "Cherlyn Evette Smith platform (Branch)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ky-house-26",
+      "office": "Kentucky House, District 26",
+      "kind": "candidate",
+      "description": "A state representative votes on Kentucky laws and the state budget. Uncontested.",
+      "area": {
+        "type": "State House district",
+        "name": "District 26"
+      },
+      "candidates": [
+        {
+          "id": "griffee",
+          "name": "Peyton Griffee",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Incumbent; first elected in a March 2024 special election."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "ky-house-27",
+      "office": "Kentucky House, District 27",
+      "kind": "candidate",
+      "area": {
+        "type": "State House district",
+        "name": "District 27"
+      },
+      "description": "A state representative serves a two-year term and votes on Kentucky's laws, taxes and the two-year state budget. Open seat: Rep. Nancy Tate retired.",
+      "candidates": [
+        {
+          "id": "redmon",
+          "name": "Joseph Redmon",
+          "party": "Republican",
+          "bio": "Republican from Brandenburg who won a four-way primary for this open seat (Meade County and part of Hardin County).",
+          "sources": [
+            {
+              "url": "https://www.ballotready.org/people/joseph-redmon",
+              "title": "Joseph Redmon (BallotReady)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His candidate profile says state spending should focus on public health and safety, infrastructure and training/education, supports moving toward eliminating the income tax, and lists election positions (photo ID, paper ballots, cleaning voter rolls). No statements found on private-school funding, abortion exceptions or teacher pay.",
+            "checked": [
+              "BallotReady",
+              "iVoterGuide",
+              "Hardin Local interviews (content not searchable)",
+              "Vote411",
+              "News-Enterprise"
+            ]
+          }
+        },
+        {
+          "id": "doman",
+          "name": "Susan C. Doman",
+          "party": "Democratic",
+          "website": "https://www.susandoman.com/",
+          "bio": "Meade County Planning and Zoning commissioner. Her campaign says she taught at the Army Command and General Staff College and advised the commanding general of U.S. Army North.",
+          "sources": [
+            {
+              "url": "https://www.susandoman.com/about",
+              "title": "About (Doman campaign)",
+              "accessed": "2026-11-28"
+            }
+          ],
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Her campaign lists four priorities: affordability, accountability (open financial records and public input on industrial development), smart growth that fits the area's rural character, and education (strong public schools, teacher support, expanded pre-K). No statements found on the state income tax, private-school funding or abortion.",
+            "checked": [
+              "Campaign website",
+              "Hardin Local interview",
+              "iVoterGuide (unreliable)",
+              "Hardin County Democrats site",
+              "Vote411",
+              "News-Enterprise"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "hd27-income-tax",
+          "topic": "State income tax",
+          "text": "Kentucky should keep lowering the state income tax until it is gone.",
+          "context": "A 2022 law lowers the rate step by step toward zero when budget conditions are met. The rate is 3.5% for 2026.",
+          "positions": {
+            "redmon": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Calls the legislature's move toward eliminating the income tax a good thing.",
+              "sources": [
+                {
+                  "url": "https://www.ballotready.org/people/joseph-redmon",
+                  "title": "Joseph Redmon (BallotReady)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "doman": {
+              "stance": null,
+              "summary": "Focuses on affordability and household costs; no statement on the income tax found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "hd27-school-funding",
+          "topic": "Public school funding",
+          "text": "The state should spend more on public schools and teacher pay.",
+          "positions": {
+            "redmon": {
+              "stance": null,
+              "summary": "Says state spending should include training and education; no statement on raising school funding or teacher pay found.",
+              "sources": []
+            },
+            "doman": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "Backs strong public schools, support for teachers and expanded pre-K; no specific funding figure.",
+              "sources": [
+                {
+                  "url": "https://www.susandoman.com/",
+                  "title": "Susan Doman campaign site",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "district-judge-1",
+      "office": "District Judge, 9th Judicial District, 1st Division",
+      "kind": "judicial",
+      "description": "Nonpartisan. Hears misdemeanors, traffic cases, small claims and preliminary hearings in Hardin County. Uncontested open seat.",
+      "candidates": [
+        {
+          "id": "lewis",
+          "name": "Shelt Michael Lewis",
+          "bio": "Assistant attorney in the Hardin County Attorney's Office and owner of a private law practice; first run for public office."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "district-judge-2",
+      "office": "District Judge, 9th Judicial District, 2nd Division",
+      "kind": "judicial",
+      "description": "Nonpartisan. Hears misdemeanors, traffic cases, small claims and preliminary hearings in Hardin County. Uncontested.",
+      "candidates": [
+        {
+          "id": "shumate",
+          "name": "Kim Winkenhofer Shumate"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-judge-executive",
+      "office": "Hardin County Judge/Executive",
+      "kind": "candidate",
+      "description": "The judge/executive is the county's chief executive: proposes the county budget, runs county departments such as EMS, roads and emergency services, and presides over and votes on Fiscal Court.",
+      "candidates": [
+        {
+          "id": "taul",
+          "name": "Keith Taul",
+          "party": "Republican",
+          "incumbent": true,
+          "website": "https://keithtaulforhardin.com/",
+          "bio": "Judge/Executive since January 2023. Ran for a second term on the county's 2030 Roadmap: public safety, transparency and efficiency, economic development and infrastructure, and community improvement."
+        },
+        {
+          "id": "duvall",
+          "name": "J.J. Duvall",
+          "party": "Democratic",
+          "bio": "Three-term mayor of Radcliff who did not seek re-election as mayor in order to run. Pointed to Radcliff being debt-free for five budget cycles and to $50 million in development in 2025.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No 2026 campaign platform, questionnaire or forum coverage stating his positions on county taxes, EMS pay or a Glendale station was found. After the election he said he would review EMS and county finances under a 100-day plan. An older Hardin Chamber questionnaire, probably from his earlier run for the office, has him proposing a consolidated 911 center and working with the jailer to find jail savings. A recorded Hardin Local interview exists but its content couldn't be searched.",
+            "checked": [
+              "The News-Enterprise election coverage",
+              "WHAS11 post-election coverage",
+              "Hardin Chamber candidate questionnaire (older)",
+              "Hardin Local interview listing",
+              "Candidate forum searches",
+              "Hardin County Democrats ballot page",
+              "Search for a campaign website (none found)"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "je-property-tax",
+          "topic": "Taxes",
+          "text": "The county should keep lowering its property tax rate.",
+          "context": "In 2026 Fiscal Court set the county real-estate rate at 10.7 cents per $100 of assessed value, down from 11.6 cents in 2023. Rising property values meant total revenue still grew.",
+          "positions": {
+            "taul": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "His campaign lists property tax cuts as a priority and points to the rate dropping since 2023.",
+              "sources": [
+                {
+                  "url": "https://keithtaulforhardin.com/hardin-county-issues/",
+                  "title": "Hardin County issues (Keith Taul campaign)",
+                  "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://wolf943.com/hardin-county-fiscal-court-approves-2026-tax-rates/",
+                  "title": "Hardin County Fiscal Court approves 2026 tax rates (WOLF 94.3)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "duvall": {
+              "stance": null,
+              "summary": "No stated position on the county property tax rate found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "je-ems-pay",
+          "topic": "Emergency services",
+          "text": "The county should raise pay for its EMS workers beyond the regular cost-of-living increase.",
+          "context": "In 2026 magistrates removed a proposed EMS pay-grade increase from the judge/executive's budget before passing it 7-1.",
+          "positions": {
+            "taul": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "His 2026-27 budget proposed an EMS pay-grade increase; he voted against the final budget after magistrates removed it.",
+              "sources": [
+                {
+                  "url": "https://www.hardincountyky.gov/623/JudgeExecutives-Fiscal-Year-20262027-Pro",
+                  "title": "Judge/Executive's Budget Proposal 2026-2027 (Hardin County)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "duvall": {
+              "stance": null,
+              "summary": "Called EMS a top priority and said he would review it, but no position on EMS pay found.",
+              "sources": [
+                {
+                  "url": "https://www.whas11.com/article/news/politics/elections/jj-duvall-beats-incumbent-judge-executive-keith-taul-race-hardin-county-kentucky/417-a7b87bb7-cd31-47c8-afbb-771f759a5278",
+                  "title": "Longtime mayor beats incumbent to win judge/executive race (WHAS11)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "je-glendale-station",
+          "topic": "Growth",
+          "text": "The county should build a new fire and EMS station in Glendale, near the BlueOval SK battery plant.",
+          "positions": {
+            "taul": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "His 2026-27 budget proposal set aside money for emergency services projects mainly in Glendale, including a new fire/EMS station.",
+              "sources": [
+                {
+                  "url": "https://www.hardincountyky.gov/623/JudgeExecutives-Fiscal-Year-20262027-Pro",
+                  "title": "Judge/Executive's Budget Proposal 2026-2027 (Hardin County)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "duvall": {
+              "stance": null,
+              "summary": "No stated position on a Glendale station found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "je-jail-subsidy",
+          "topic": "Jail costs",
+          "text": "The county should cut the amount of general tax money it puts into running the jail.",
+          "positions": {
+            "taul": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "His office's 2025 year-in-review lists reducing Fiscal Court subsidies to the Detention Center as a 2026 goal.",
+              "sources": [
+                {
+                  "url": "https://www.hardincountyky.gov/DocumentCenter/View/4480/2025-Year-in-Review",
+                  "title": "Judge/Executive 2025 Year in Review (Hardin County)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "duvall": {
+              "stance": 1,
+              "confidence": "low",
+              "summary": "In an older candidate questionnaire he recommended working with the jailer to find savings while protecting staff safety; no 2026 statement found.",
+              "sources": [
+                {
+                  "url": "https://hardinchamber.com/j-j-duval/",
+                  "title": "J.J. Duvall candidate questionnaire (Hardin Chamber, older)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardin-attorney",
+      "office": "Hardin County Attorney",
+      "kind": "candidate",
+      "description": "Prosecutes misdemeanors and juvenile cases and gives legal advice to county government. Uncontested.",
+      "candidates": [
+        {
+          "id": "attorney",
+          "name": "Donald C. Jones",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-clerk",
+      "office": "Hardin County Clerk",
+      "kind": "candidate",
+      "description": "Runs elections, vehicle registration and public records for the county. Uncontested.",
+      "candidates": [
+        {
+          "id": "clerk",
+          "name": "Brian D. Smith",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-sheriff",
+      "office": "Hardin County Sheriff",
+      "kind": "candidate",
+      "description": "The sheriff runs the county's law enforcement agency: patrols, court papers, school resource officers, and property tax collection.",
+      "candidates": [
+        {
+          "id": "ward",
+          "name": "John Ward",
+          "party": "Democratic",
+          "incumbent": true,
+          "website": "https://johnwardforsheriff.com/",
+          "bio": "Sheriff since 2015 and a former Kentucky State Police officer. Highlights more than a dozen school resource officers, an expanded K9 unit, drones and body cameras."
+        },
+        {
+          "id": "oden",
+          "name": "Willie Oden",
+          "party": "Republican",
+          "website": "https://odenforsheriff.com/",
+          "bio": "Retired U.S. Army sergeant major from Radcliff. Plans to keep road patrol at current levels, keep deputies in schools, continue technology upgrades, support Veterans Court and start a youth Explorers program.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His priorities largely match current office practice (patrol, deputies in schools, technology, Veterans Court), with added focus on domestic violence and human trafficking and a youth Explorers program. No statements on immigration enforcement or treatment versus enforcement were found.",
+            "checked": [
+              "Campaign website",
+              "The News-Enterprise candidate profiles",
+              "WDRB 2018 coverage",
+              "Hardin Local interview listing",
+              "Vote411",
+              "Searches on immigration, drugs and staffing"
+            ]
+          }
+        }
+      ],
+      "statements": [
+        {
+          "id": "sheriff-domestic-violence",
+          "topic": "Domestic violence",
+          "text": "The sheriff's office should make domestic violence cases a top priority, with required follow-up contact with every victim.",
+          "positions": {
+            "ward": {
+              "stance": null,
+              "summary": "No stated position on domestic violence policy found.",
+              "sources": []
+            },
+            "oden": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "Calls domestic violence a main priority and proposes required prompt follow-up with victims and victim-focused training.",
+              "sources": [
+                {
+                  "url": "https://odenforsheriff.com/fighting-domestic-violence-human-trafficking/",
+                  "title": "Fighting Domestic Violence/Human Trafficking (Oden campaign)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "sheriff-immigration",
+          "topic": "Immigration",
+          "text": "County deputies should help federal immigration agents when asked.",
+          "positions": {
+            "ward": {
+              "stance": 1,
+              "confidence": "medium",
+              "summary": "Discussing a 2025 state bill, said his office will always assist federal law enforcement when asked.",
+              "sources": [
+                {
+                  "url": "https://www.whas11.com/article/news/politics/kentucky-bill-strengthen-federal-immigration-enforcement-efforts-local-state-law-enforcement/417-85c48275-d264-4db8-a4fc-e24692d3fd76",
+                  "title": "Kentucky bill aims to strengthen federal immigration enforcement efforts (WHAS11)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "oden": {
+              "stance": null,
+              "summary": "No stated position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "sheriff-addiction-treatment",
+          "topic": "Drugs and addiction",
+          "text": "Connecting people with addiction treatment should be a bigger part of the sheriff's approach to drugs.",
+          "positions": {
+            "ward": {
+              "stance": 1,
+              "confidence": "low",
+              "summary": "Quoted in a 2026 National Sheriffs' Association campaign saying treatment can work and recovery is possible; no local treatment proposal found.",
+              "sources": [
+                {
+                  "url": "https://www.sheriffs.org/wp-content/uploads/2026/08/2026-Substance-Use-Disorder-PSA-National-Press-Release.pdf",
+                  "title": "Substance use disorder PSA press release (National Sheriffs' Association)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "oden": {
+              "stance": null,
+              "summary": "No stated position found; his plan includes supporting Veterans Court.",
+              "sources": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardin-jailer",
+      "office": "Hardin County Jailer",
+      "kind": "candidate",
+      "description": "The jailer runs the Hardin County Detention Center, including staffing, security, inmate programs and housing state inmates for pay.",
+      "candidates": [
+        {
+          "id": "lindblom",
+          "name": "Josh \"Big Josh\" Lindblom",
+          "party": "Democratic",
+          "incumbent": true,
+          "bio": "Jailer since 2019; Kentucky Jailers Association Jailer of the Year in 2023 and its board president in 2024. Points to the jail's GED, work-release, life-skills, substance abuse and culinary programs.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No 2026 campaign platform or questionnaire found. As Jailers Association president he has said people with mental illness need treatment rather than jail and pushed for state mental health funding. His July 2026 report to Fiscal Court listed about 600 inmates on average, about $340,000 a month in lodging income and over 11,500 inmate work hours.",
+            "checked": [
+              "The News-Enterprise coverage",
+              "Fiscal Court meeting reports",
+              "Kentucky Jailers Association / KACo coverage",
+              "Local radio",
+              "Search for campaign website (none found)"
+            ]
+          }
+        },
+        {
+          "id": "reynolds",
+          "name": "Robert \"Rob\" Reynolds",
+          "party": "Republican",
+          "website": "https://robreynoldsforjailer.com/",
+          "bio": "Military veteran and retired deputy jailer with about 19 years at the Detention Center, including as operations lieutenant. Third run for jailer; pledged \"professionalism, transparency and integrity.\""
+        }
+      ],
+      "statements": [
+        {
+          "id": "jail-staffing",
+          "topic": "Staffing",
+          "text": "The jail should hire enough staff to meet national corrections staffing recommendations, even if it costs the county more.",
+          "positions": {
+            "lindblom": {
+              "stance": null,
+              "summary": "No stated position on staffing levels found.",
+              "sources": []
+            },
+            "reynolds": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Platform calls for raising staffing to national association recommended levels (platform page is undated).",
+              "sources": [
+                {
+                  "url": "https://robreynoldsforjailer.com/platform/",
+                  "title": "Rob's Platform (Reynolds campaign)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "jail-treatment-beds",
+          "topic": "Addiction treatment",
+          "text": "The jail should add more beds to its addiction treatment program.",
+          "positions": {
+            "lindblom": {
+              "stance": null,
+              "summary": "Lists substance abuse treatment among existing programs; no position on expanding it found.",
+              "sources": []
+            },
+            "reynolds": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Proposes expanding drug treatment to about 80 beds, saying it would raise revenue and lower local taxes.",
+              "sources": [
+                {
+                  "url": "https://robreynoldsforjailer.com/platform/",
+                  "title": "Rob's Platform (Reynolds campaign)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "jail-mental-illness",
+          "topic": "Mental health",
+          "text": "Jail is an appropriate place to hold people whose main problem is serious mental illness.",
+          "positions": {
+            "lindblom": {
+              "stance": -2,
+              "confidence": "medium",
+              "summary": "Said in 2024 that people with mental health issues don't need to be warehoused in a jail or prison and need help.",
+              "sources": [
+                {
+                  "url": "https://quicksie983.com/2024/06/lindblom-named-kentucky-jailers-association-board-president/",
+                  "title": "Lindblom named Kentucky Jailers Association board president (Quicksie 98.3)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "reynolds": {
+              "stance": null,
+              "summary": "No stated position found.",
+              "sources": []
+            }
+          }
+        },
+        {
+          "id": "jail-work-program",
+          "topic": "Inmate work programs",
+          "text": "Inmate work-release programs should be run by the jail itself instead of an outside contractor.",
+          "positions": {
+            "lindblom": {
+              "stance": null,
+              "summary": "Defended the jail's programs in an earlier race; no position on contractor versus in-house found.",
+              "sources": []
+            },
+            "reynolds": {
+              "stance": 2,
+              "confidence": "low",
+              "summary": "In an earlier campaign said he would bring the work program in-house so inmates keep what they earn; no 2026 restatement found.",
+              "sources": [
+                {
+                  "url": "https://www.thenewsenterprise.com/news/local/reynolds-announces-challenge-for-jailer/article_7a05bca1-72d0-5392-9059-c079ed9d9e35.html",
+                  "title": "Reynolds announces challenge for jailer (The News-Enterprise)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardin-coroner",
+      "office": "Hardin County Coroner",
+      "kind": "candidate",
+      "description": "Investigates sudden or unexplained deaths. Uncontested.",
+      "candidates": [
+        {
+          "id": "coroner",
+          "name": "Pat Elmore",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-pva",
+      "office": "Hardin County Property Valuation Administrator",
+      "kind": "candidate",
+      "description": "The PVA sets the assessed value of real estate for property taxes. The PVA does not set tax rates. Open seat. Candidates must pass a state qualifying exam. Neither candidate published a policy platform, so this race shows background only.",
+      "candidates": [
+        {
+          "id": "overstreet",
+          "name": "Casey Overstreet",
+          "party": "Republican",
+          "bio": "Elizabethtown business co-owner who says he worked closely with the PVA office for years through mortgage lending. Won a three-way Republican primary."
+        },
+        {
+          "id": "king",
+          "name": "Kristofor King",
+          "party": "Democratic",
+          "bio": "Vine Grove City Council member since 2010 and mayor pro tem; Leadership Hardin County graduate. Says his work involves the PVA office regularly."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-surveyor",
+      "office": "Hardin County Surveyor",
+      "kind": "candidate",
+      "description": "Handles official land surveys for the county. Uncontested.",
+      "candidates": [
+        {
+          "id": "surveyor",
+          "name": "Eric Spurrier",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-1",
+      "office": "Hardin County Magistrate, District 1",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 1"
+      },
+      "candidates": [
+        {
+          "id": "yates",
+          "name": "Chris Yates",
+          "party": "Democratic",
+          "incumbent": true,
+          "bio": "Sitting District 1 magistrate.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No stated campaign positions on taxes, growth or roads found. In March 2025 he moved to approve a Fiscal Court resolution ruling out renegotiating the Pearl Hollow landfill lease, which passed 6-3; his opponent has no stated landfill position to compare.",
+            "checked": [
+              "Hardin Local candidate page and interview listing",
+              "Fiscal Court minutes 2025",
+              "News-Enterprise magistrate race coverage"
+            ]
+          }
+        },
+        {
+          "id": "meinshausen",
+          "name": "Walter D. Meinshausen",
+          "party": "Republican",
+          "bio": "Republican nominee, unopposed in the May 2026 primary.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No questionnaire answers, forum coverage, campaign site or news quotes found.",
+            "checked": [
+              "Hardin Local candidate page",
+              "County clerk candidate report",
+              "News-Enterprise",
+              "General name searches"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-2",
+      "office": "Hardin County Magistrate, District 2",
+      "kind": "candidate",
+      "description": "A magistrate is one of eight members of Fiscal Court, which sets the county budget, taxes and ordinances. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 2"
+      },
+      "candidates": [
+        {
+          "id": "saltsman",
+          "name": "Kenny Saltsman",
+          "party": "Democratic",
+          "incumbent": true,
+          "bio": "Incumbent magistrate."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-3",
+      "office": "Hardin County Magistrate, District 3",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 3"
+      },
+      "candidates": [
+        {
+          "id": "whitehead",
+          "name": "Patsy Whitehead",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Sitting District 3 magistrate.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No stated campaign positions found, and no recorded Fiscal Court vote that clearly separated her from her opponent.",
+            "checked": [
+              "County directory",
+              "Fiscal Court minutes 2025-2026",
+              "Hardin Local magistrate pages",
+              "News-Enterprise"
+            ]
+          }
+        },
+        {
+          "id": "keck",
+          "name": "E. Spencer Keck",
+          "party": "Democratic",
+          "bio": "Democratic nominee, unopposed in the primary.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No questionnaire, forum or campaign website content found.",
+            "checked": [
+              "County clerk candidate report",
+              "Hardin County Democrats ballot page",
+              "Hardin Local magistrate pages",
+              "Name searches"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-4",
+      "office": "Hardin County Magistrate, District 4",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 4"
+      },
+      "candidates": [
+        {
+          "id": "clem",
+          "name": "Fred Clem Jr.",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Sitting District 4 magistrate and former chair of the Fiscal Court's Solid Waste Committee.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No stated campaign positions found. Fiscal Court minutes show him active on landfill and solid-waste matters, including voting for the March 2025 landfill lease resolution; his opponent has no stated position on these to compare.",
+            "checked": [
+              "Fiscal Court minutes 2025-2026",
+              "Hardin Local candidate page",
+              "News-Enterprise"
+            ]
+          }
+        },
+        {
+          "id": "leffew",
+          "name": "Travis Leffew",
+          "party": "Democratic",
+          "bio": "Medicaid social worker who says he has managed multi-million-dollar budgets.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His campaign site and interview listing describe his background, but no specific positions on taxes, roads or growth were found.",
+            "checked": [
+              "Campaign website (travis4magistrate.com)",
+              "Hardin Local candidate page",
+              "Hardin County Democrats ballot page",
+              "News-Enterprise"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-5",
+      "office": "Hardin County Magistrate, District 5",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 5"
+      },
+      "candidates": [
+        {
+          "id": "pennington",
+          "name": "Aaron Pennington",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Sitting District 5 magistrate.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No stated campaign positions found, and no recorded vote that separated him from his opponent.",
+            "checked": [
+              "County elected officials page",
+              "Campaign Facebook listing",
+              "Fiscal Court minutes",
+              "Hardin Local",
+              "News-Enterprise"
+            ]
+          }
+        },
+        {
+          "id": "becker",
+          "name": "Jim Becker",
+          "party": "Democratic",
+          "bio": "Wrote a proposed managed natural landscapes ordinance for Elizabethtown homeowners.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His campaign uses the slogan \"Smart Growth. Clean Communities. Rural Values.\" and says growth should be \"guided with wisdom, not just speed.\" No specific positions on taxes, zoning cases or spending were found.",
+            "checked": [
+              "Campaign website (becker4district5.org)",
+              "Hardin Local candidate page",
+              "News-Enterprise"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-6",
+      "office": "Hardin County Magistrate, District 6",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances. Open seat.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 6"
+      },
+      "candidates": [
+        {
+          "id": "buckles",
+          "name": "William \"Jason\" Buckles",
+          "party": "Republican",
+          "bio": "Won a three-way Republican primary for the open seat covering Glendale and southeastern Hardin County.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No questionnaire or forum answers found.",
+            "checked": [
+              "Hardin Local District 6 page",
+              "WKU Public Radio battery plant coverage",
+              "News-Enterprise magistrate coverage"
+            ]
+          }
+        },
+        {
+          "id": "thomas",
+          "name": "Frederick Jerome \"Fred\" Thomas",
+          "party": "Democratic",
+          "bio": "Democratic nominee, unopposed in the primary.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No campaign website, questionnaire or news quotes found.",
+            "checked": [
+              "County clerk candidate report",
+              "Hardin County Democrats ballot page",
+              "Hardin Local magistrate pages",
+              "Name searches"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-7",
+      "office": "Hardin County Magistrate, District 7",
+      "kind": "candidate",
+      "description": "Magistrates sit on the Hardin County Fiscal Court, which sets the county budget and tax rates, oversees county roads and services, and passes county ordinances.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 7"
+      },
+      "candidates": [
+        {
+          "id": "hicks",
+          "name": "Larry Allen Hicks",
+          "party": "Republican",
+          "incumbent": true,
+          "bio": "Sitting District 7 magistrate.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No stated campaign positions found. In March 2025 he moved to table the landfill lease resolution, saying negotiations were ongoing; his opponent has no stated position to compare.",
+            "checked": [
+              "Fiscal Court minutes 2025",
+              "News-Enterprise",
+              "Hardin Local"
+            ]
+          }
+        },
+        {
+          "id": "mapp",
+          "name": "Stephen Mapp",
+          "party": "Democratic",
+          "bio": "Working parent and supervisor; Democratic nominee.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "His campaign site says rural county budgets are under strain; no specific proposals found.",
+            "checked": [
+              "Campaign website (mapp4ky.com)",
+              "Hardin Local candidate page",
+              "Hardin County Democrats ballot page"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-magistrate-8",
+      "office": "Hardin County Magistrate, District 8",
+      "kind": "candidate",
+      "description": "A magistrate is one of eight members of Fiscal Court, which sets the county budget, taxes and ordinances. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 8"
+      },
+      "candidates": [
+        {
+          "id": "muse",
+          "name": "Kenny Muse",
+          "party": "Republican",
+          "bio": "Won the Republican primary by two votes."
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-2",
+      "office": "Hardin County Constable, District 2",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 2"
+      },
+      "candidates": [
+        {
+          "id": "craig",
+          "name": "Barry W. Craig",
+          "party": "Democratic"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-3",
+      "office": "Hardin County Constable, District 3",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 3"
+      },
+      "candidates": [
+        {
+          "id": "bays",
+          "name": "John Bays",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-4",
+      "office": "Hardin County Constable, District 4",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 4"
+      },
+      "candidates": [
+        {
+          "id": "curry",
+          "name": "Brandon K. Curry",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-5",
+      "office": "Hardin County Constable, District 5",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 5"
+      },
+      "candidates": [
+        {
+          "id": "luebbert",
+          "name": "Brad P. Luebbert",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-6",
+      "office": "Hardin County Constable, District 6",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. No policy positions researched for this office.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 6"
+      },
+      "candidates": [
+        {
+          "id": "myers",
+          "name": "Nathan Myers",
+          "party": "Republican"
+        },
+        {
+          "id": "bennett",
+          "name": "Sylvester Bennett",
+          "party": "Democratic"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-7",
+      "office": "Hardin County Constable, District 7",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 7"
+      },
+      "candidates": [
+        {
+          "id": "drake",
+          "name": "Stephen Drake",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-constable-8",
+      "office": "Hardin County Constable, District 8",
+      "kind": "candidate",
+      "description": "Constables are peace officers who mainly serve court papers. Uncontested.",
+      "area": {
+        "type": "Magistrate district",
+        "name": "District 8"
+      },
+      "candidates": [
+        {
+          "id": "parrett",
+          "name": "Donald Parrett",
+          "party": "Republican"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "soil-water",
+      "office": "Hardin County Soil and Water Conservation District Supervisor",
+      "kind": "candidate",
+      "description": "Nonpartisan. Oversees local soil and water conservation programs.",
+      "candidates": [
+        {
+          "id": "thomas-l",
+          "name": "J. Larry Thomas"
+        },
+        {
+          "id": "wooden",
+          "name": "Steve Wooden"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-schools-2",
+      "office": "Hardin County Board of Education, District 2",
+      "kind": "candidate",
+      "description": "Nonpartisan. The board hires the superintendent and approves the school budget. Uncontested.",
+      "area": {
+        "type": "School board",
+        "name": "Hardin County Schools, District 2"
+      },
+      "candidates": [
+        {
+          "id": "sego",
+          "name": "Ben Sego"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "hardin-schools-3",
+      "office": "Hardin County Board of Education, District 3",
+      "kind": "candidate",
+      "description": "Nonpartisan. The board hires the superintendent and approves the school budget. Uncontested.",
+      "area": {
+        "type": "School board",
+        "name": "Hardin County Schools, District 3"
+      },
+      "candidates": [
+        {
+          "id": "richardson",
+          "name": "Robby Richardson"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "etown-schools",
+      "office": "Elizabethtown Independent Board of Education",
+      "kind": "candidate",
+      "description": "Nonpartisan. Three candidates for three seats.",
+      "voteFor": 3,
+      "area": {
+        "type": "School board",
+        "name": "Elizabethtown Independent Schools"
+      },
+      "candidates": [
+        {
+          "id": "godfrey",
+          "name": "Paul Godfrey"
+        },
+        {
+          "id": "iman",
+          "name": "Kim Headspeth Iman"
+        },
+        {
+          "id": "wallace",
+          "name": "Guy Wallace"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "etown-mayor",
+      "office": "Mayor of Elizabethtown",
+      "kind": "candidate",
+      "description": "Nonpartisan. Uncontested.",
+      "area": {
+        "type": "City",
+        "name": "Elizabethtown"
+      },
+      "candidates": [
+        {
+          "id": "gregory",
+          "name": "Jeff Gregory"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "etown-council",
+      "office": "Elizabethtown City Council",
+      "kind": "candidate",
+      "description": "Nonpartisan. Nine candidates for six seats. Positions not yet researched.",
+      "voteFor": 6,
+      "area": {
+        "type": "City",
+        "name": "Elizabethtown"
+      },
+      "candidates": [
+        {
+          "id": "tyler",
+          "name": "Mika Tyler"
+        },
+        {
+          "id": "springsteen",
+          "name": "Julia Springsteen"
+        },
+        {
+          "id": "fulkerson",
+          "name": "Marty E. Fulkerson"
+        },
+        {
+          "id": "isaacs",
+          "name": "Tim Isaacs"
+        },
+        {
+          "id": "jones",
+          "name": "E. Lamar Jones"
+        },
+        {
+          "id": "reesor",
+          "name": "Bryan \"Cheese\" Reesor"
+        },
+        {
+          "id": "shaw",
+          "name": "Jim Shaw"
+        },
+        {
+          "id": "sublett",
+          "name": "Titus Sublett"
+        },
+        {
+          "id": "simmons",
+          "name": "Logan Simmons"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "radcliff-mayor",
+      "office": "Mayor of Radcliff",
+      "kind": "candidate",
+      "description": "Nonpartisan. The mayor runs city government, including police, public works and planning, and works with the city council on the budget.",
+      "area": {
+        "type": "City",
+        "name": "Radcliff"
+      },
+      "candidates": [
+        {
+          "id": "owens",
+          "name": "Terry Owens",
+          "bio": "Radcliff city council member and retired Army lieutenant colonel who served 30 years in the Army Medical Department.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "News-Enterprise coverage says both candidates have their own ideas for bringing business to the city and both value transparency; no specific proposals from him were found in search results.",
+            "checked": [
+              "News-Enterprise mayoral race series",
+              "Hardin Local interview",
+              "Council vote searches"
+            ]
+          }
+        },
+        {
+          "id": "murrell",
+          "name": "Toshie Murrell",
+          "bio": "Radcliff city council member and founder of the nonprofit Forever Homes for Paws.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Proposed a new, expanded community park on about 40 acres of vacant city-owned land near Dawley Park. No comparable position from her opponent was found.",
+            "checked": [
+              "News-Enterprise mayoral race series",
+              "Hardin Local interview listing",
+              "Council vote searches"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "radcliff-council",
+      "office": "Radcliff City Council",
+      "kind": "candidate",
+      "description": "Nonpartisan. Twelve candidates for six seats. Positions not yet researched.",
+      "voteFor": 6,
+      "area": {
+        "type": "City",
+        "name": "Radcliff"
+      },
+      "candidates": [
+        {
+          "id": "deroche",
+          "name": "Pamela J. DeRoche"
+        },
+        {
+          "id": "lett-jackson",
+          "name": "Aundra Lett-Jackson"
+        },
+        {
+          "id": "thompson",
+          "name": "Kim Thompson"
+        },
+        {
+          "id": "johnson",
+          "name": "Serenity Johnson"
+        },
+        {
+          "id": "gaskins",
+          "name": "LaQuita Y. Gaskins"
+        },
+        {
+          "id": "mahanna",
+          "name": "Robert \"Bob\" Mahanna"
+        },
+        {
+          "id": "kennedy",
+          "name": "Lynnette Kennedy"
+        },
+        {
+          "id": "brown",
+          "name": "Jerry Brown"
+        },
+        {
+          "id": "ager-booi",
+          "name": "Alyssa C. Ager-Booi"
+        },
+        {
+          "id": "mclaurin",
+          "name": "Mitchell McLaurin"
+        },
+        {
+          "id": "crum",
+          "name": "Steve Crum"
+        },
+        {
+          "id": "bell",
+          "name": "Maria Bell"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "vine-grove-mayor",
+      "office": "Mayor of Vine Grove",
+      "kind": "candidate",
+      "description": "Nonpartisan. The mayor runs city government and services and works with the city council on the budget.",
+      "area": {
+        "type": "City",
+        "name": "Vine Grove"
+      },
+      "candidates": [
+        {
+          "id": "ogden",
+          "name": "Pamela Ogden",
+          "incumbent": true,
+          "bio": "Sitting mayor and former city council member.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "As mayor she worked on placing a county EMS vehicle at Firehouse #1, and the police department added license-plate cameras. No campaign platform statements comparable to her opponent's were found.",
+            "checked": [
+              "News-Enterprise",
+              "Local radio coverage",
+              "Council meeting coverage",
+              "Hardin Local candidate page"
+            ]
+          }
+        },
+        {
+          "id": "hudson",
+          "name": "Selena Hudson",
+          "bio": "Third-term city council member; formerly on the Planning and Zoning Commission and led the Radcliff Small Business Alliance.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "Lists cutting wasteful spending and reducing city debt as her top priority, plus public safety and drainage. Said wastewater systems must keep pace with growth.",
+            "checked": [
+              "Campaign website",
+              "News-Enterprise filing coverage",
+              "Hardin Local candidate page"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "vine-grove-council",
+      "office": "Vine Grove City Council",
+      "kind": "candidate",
+      "description": "Nonpartisan. Nine candidates for six seats. Positions not yet researched.",
+      "voteFor": 6,
+      "area": {
+        "type": "City",
+        "name": "Vine Grove"
+      },
+      "candidates": [
+        {
+          "id": "spangenberger",
+          "name": "Donna M. Spangenberger"
+        },
+        {
+          "id": "banks",
+          "name": "Jennifer Yvonne Banks"
+        },
+        {
+          "id": "sisco",
+          "name": "Kathleen \"Kathy\" Sisco"
+        },
+        {
+          "id": "rolwing",
+          "name": "Frances Mayo Rolwing"
+        },
+        {
+          "id": "dennis",
+          "name": "Lonnie Dennis"
+        },
+        {
+          "id": "dunn",
+          "name": "Mary Dunn"
+        },
+        {
+          "id": "mattingly",
+          "name": "Debra Mattingly"
+        },
+        {
+          "id": "holmes",
+          "name": "Stan Holmes"
+        },
+        {
+          "id": "brown",
+          "name": "Diane M. Brown"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "west-point-mayor",
+      "office": "Mayor of West Point",
+      "kind": "candidate",
+      "description": "Nonpartisan. The mayor runs the small river city's government and services.",
+      "area": {
+        "type": "City",
+        "name": "West Point"
+      },
+      "candidates": [
+        {
+          "id": "culver",
+          "name": "Dwayne Culver",
+          "bio": "West Point city council member.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "No campaign statements, forum coverage or stated priorities found.",
+            "checked": [
+              "City council minutes 2025",
+              "Hardin Local",
+              "Local TV coverage"
+            ]
+          }
+        },
+        {
+          "id": "ciresi",
+          "name": "Richard A. Ciresi Sr.",
+          "incumbent": true,
+          "bio": "Sitting mayor; led the city through the April 2025 Ohio River flooding.",
+          "deepDive": {
+            "date": "2026-11-28",
+            "summary": "The city has pursued FEMA claims and flood mitigation money under his leadership. No campaign platform found.",
+            "checked": [
+              "City council minutes 2025",
+              "City officials page",
+              "Local TV flood coverage",
+              "Hardin Local"
+            ]
+          }
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "west-point-council",
+      "office": "West Point City Council",
+      "kind": "candidate",
+      "description": "Nonpartisan. Ten candidates for six seats. Positions not yet researched.",
+      "voteFor": 6,
+      "area": {
+        "type": "City",
+        "name": "West Point"
+      },
+      "candidates": [
+        {
+          "id": "duke",
+          "name": "Kevin M. Duke"
+        },
+        {
+          "id": "jr.",
+          "name": "Vernon \"Butch\" Curl Jr."
+        },
+        {
+          "id": "jr.-2",
+          "name": "Edward \"Eddie\" Moore Jr."
+        },
+        {
+          "id": "taylor",
+          "name": "Donna Taylor"
+        },
+        {
+          "id": "sabol",
+          "name": "Jo Annette Sabol"
+        },
+        {
+          "id": "mcvey",
+          "name": "Christopher McVey"
+        },
+        {
+          "id": "frost",
+          "name": "Joseph R. Frost"
+        },
+        {
+          "id": "bickel",
+          "name": "Michael A. Bickel"
+        },
+        {
+          "id": "misback",
+          "name": "Mark Misback"
+        },
+        {
+          "id": "mccreary",
+          "name": "Chuck McCreary"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "sonora-mayor",
+      "office": "Mayor of Sonora",
+      "kind": "candidate",
+      "description": "Nonpartisan. Uncontested.",
+      "area": {
+        "type": "City",
+        "name": "Sonora"
+      },
+      "candidates": [
+        {
+          "id": "hodges",
+          "name": "Earl \"Tee\" Hodges"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "sonora-commission",
+      "office": "Sonora City Commission",
+      "kind": "candidate",
+      "description": "Nonpartisan. Four candidates for four seats.",
+      "voteFor": 4,
+      "area": {
+        "type": "City",
+        "name": "Sonora"
+      },
+      "candidates": [
+        {
+          "id": "manakee",
+          "name": "Duane Manakee"
+        },
+        {
+          "id": "logsdon",
+          "name": "Nita Lee Logsdon"
+        },
+        {
+          "id": "washer",
+          "name": "Donald E. Washer"
+        },
+        {
+          "id": "philpott",
+          "name": "Kevin Cody Philpott"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "upton-mayor",
+      "office": "Mayor of Upton",
+      "kind": "candidate",
+      "description": "Nonpartisan. Upton is partly in LaRue County.",
+      "area": {
+        "type": "City",
+        "name": "Upton"
+      },
+      "candidates": [
+        {
+          "id": "sadler",
+          "name": "Austin \"Boomer\" Sadler"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "upton-commission",
+      "office": "Upton City Commission",
+      "kind": "candidate",
+      "description": "Nonpartisan. Four candidates for four seats.",
+      "voteFor": 4,
+      "area": {
+        "type": "City",
+        "name": "Upton"
+      },
+      "candidates": [
+        {
+          "id": "jones",
+          "name": "Ted C. Jones"
+        },
+        {
+          "id": "oldham",
+          "name": "Trenton Oldham"
+        },
+        {
+          "id": "brackett",
+          "name": "Thomas Aaron Brackett"
+        },
+        {
+          "id": "wilcox",
+          "name": "William Eric Wilcox"
+        }
+      ],
+      "statements": []
+    },
+    {
+      "id": "amendment-1",
+      "office": "Constitutional Amendment 1 (governor's pardon power)",
+      "kind": "measure",
+      "description": "Would bar the governor from granting pardons or commuting sentences from 60 days before the election of a governor until the new governor is sworn in. Proposed by the legislature in 2026 Senate Bill 10.",
+      "candidates": [
+        {
+          "id": "yes",
+          "name": "Yes",
+          "bio": "A YES vote adds the pardon blackout period to the Kentucky Constitution."
+        },
+        {
+          "id": "no",
+          "name": "No",
+          "bio": "A NO vote leaves the governor's pardon power unchanged."
+        }
+      ],
+      "statements": [
+        {
+          "id": "am1-blackout",
+          "topic": "Pardons",
+          "text": "A governor should not be able to grant pardons or shorten sentences in the weeks around the election of the next governor.",
+          "context": "Kentucky governors have issued large numbers of pardons at the end of their terms, most recently in 2019.",
+          "positions": {
+            "yes": {
+              "stance": 2,
+              "confidence": "high",
+              "summary": "This is what the amendment does.",
+              "sources": [
+                {
+                  "url": "https://apps.legislature.ky.gov/RECORD/26rs/sb10.html",
+                  "title": "Senate Bill 10, 2026 Regular Session (Kentucky General Assembly)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "no": {
+              "stance": -2,
+              "confidence": "high",
+              "summary": "Voting no keeps the governor's pardon power available at any time.",
+              "sources": [
+                {
+                  "url": "https://ballotpedia.org/Kentucky_Limit_Governor's_Pardon_Power_and_Commutations_Near_General_Election_Amendment_(2026)",
+                  "title": "Kentucky pardon power amendment (2026) (Ballotpedia)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "am1-wrongful",
+          "topic": "Pardons",
+          "text": "Pardons should always be available, because a person may have been wrongly convicted.",
+          "positions": {
+            "yes": {
+              "stance": -1,
+              "confidence": "medium",
+              "summary": "The amendment pauses pardons for part of each election cycle, including for people who say they were wrongly convicted.",
+              "sources": [
+                {
+                  "url": "https://www.fox19.com/2026/10/24/former-inmate-says-proposed-kentucky-pardon-restriction-could-harm-wrongfully-convicted-people/",
+                  "title": "Former inmate says proposed Kentucky pardon restriction could harm wrongfully convicted people (FOX19)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            },
+            "no": {
+              "stance": 2,
+              "confidence": "medium",
+              "summary": "Opponents argued the limit could delay relief for wrongfully convicted people.",
+              "sources": [
+                {
+                  "url": "https://www.fox19.com/2026/10/24/former-inmate-says-proposed-kentucky-pardon-restriction-could-harm-wrongfully-convicted-people/",
+                  "title": "Former inmate says proposed Kentucky pardon restriction could harm wrongfully convicted people (FOX19)",
+                  "accessed": "2026-11-28"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

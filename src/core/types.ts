@@ -40,6 +40,8 @@ export interface Candidate {
   incumbent?: boolean;
   website?: string;
   bio?: string;
+  /** Sources backing the bio and background details. */
+  sources?: Source[];
   /**
    * Record of the extra research pass done when this candidate had known
    * positions on fewer than half of the race's statements.
@@ -87,8 +89,19 @@ export interface Race {
   party?: string;
   /** How many candidates a voter may pick (default 1). */
   voteFor?: number;
+  /**
+   * Set when only voters in part of the election area see this race,
+   * e.g. { type: "State House district", name: "District 25" }.
+   */
+  area?: RaceArea;
   candidates: Candidate[];
   statements: Statement[];
+}
+
+export interface RaceArea {
+  /** Kind of district; races sharing a type are alternatives (a voter is in one). */
+  type: string;
+  name: string;
 }
 
 export type ElectionStatus =
@@ -110,5 +123,7 @@ export interface Election {
   /** Parties with a closed primary ballot (primaries only). */
   parties?: string[];
   notes?: string;
+  /** Shown on the district picker: how a voter can look up their districts. */
+  areaHelp?: string;
   races: Race[];
 }

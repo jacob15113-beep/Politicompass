@@ -105,7 +105,29 @@ export function matchRace(race: Race, answers: Answers): RaceResult {
   return { raceId: race.id, matches };
 }
 
-/** Races a voter sees, given their party in a closed primary. */
-export function racesForVoter(election: Election, party?: string): Race[] {
-  return election.races.filter((r) => !r.party || r.party === party);
+/** A voter's district picks, keyed by area type. Missing = not sure (show all). */
+export type AreaPicks = Record<string, string>;
+
+/** Area types in an election and the district names for each, in ballot order. */
+export function areaOptions(election: Election): { type: string; names: string[] }[] {
+  const byType = new Map<string, string[]>();
+  for (const r of election.races) {
+    if (!r.area) continue;
+    const names = byType.get(r.area.type) ?? [];
+    if (!names.includes(r.area.name)) names.push(r.area.name);
+    byType.set(r.area.type, names);
+  }
+  return [...byType].map(([type, names]) => ({ type, names }));
+}
+
+/**
+ * Races a voter sees, given their party in a closed primary and their districts.
+ * When a district type isn't picked, every race of that type is shown.
+ */
+export function racesForVoter(election: Election, party?: string, areas: AreaPicks = {}): Race[] {
+  return election.races.filter((r) => {
+    if (r.party && r.party !== party) return false;
+    if (r.area && areas[r.area.type] !== undefined && areas[r.area.type] !== r.area.name) return false;
+    return true;
+  });
 }

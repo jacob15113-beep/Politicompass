@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { agreement, matchCandidate, matchRace, racesForVoter, type Answers } from './match';
+import { agreement, areaOptions, matchCandidate, matchRace, racesForVoter, type Answers } from './match';
 import type { Election, Race } from './types';
 
 const race: Race = {
@@ -80,6 +80,31 @@ describe('matchRace', () => {
   it('sorts best match first and unscored candidates last', () => {
     const result = matchRace(race, { s1: { stance: -2, importance: 3 } });
     expect(result.matches.map((m) => m.candidateId)).toEqual(['b', 'a', 'c']);
+  });
+});
+
+describe('racesForVoter with districts', () => {
+  const election: Election = {
+    id: 'g',
+    name: 'g',
+    state: 'KY',
+    date: '2026-11-03',
+    type: 'general',
+    status: 'sample',
+    races: [
+      { ...race, id: 'county' },
+      { ...race, id: 'hd25', area: { type: 'State House district', name: 'District 25' } },
+      { ...race, id: 'hd26', area: { type: 'State House district', name: 'District 26' } },
+    ],
+  };
+
+  it('lists district options', () => {
+    expect(areaOptions(election)).toEqual([{ type: 'State House district', names: ['District 25', 'District 26'] }]);
+  });
+
+  it("shows only the voter's district, or all when not sure", () => {
+    expect(racesForVoter(election, undefined, { 'State House district': 'District 26' }).map((r) => r.id)).toEqual(['county', 'hd26']);
+    expect(racesForVoter(election).map((r) => r.id)).toEqual(['county', 'hd25', 'hd26']);
   });
 });
 

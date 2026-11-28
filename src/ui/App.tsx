@@ -1,25 +1,37 @@
 import { useEffect, useMemo, useState } from 'react';
-import { racesForVoter, type Answers } from '../core/match';
+import { areaOptions, racesForVoter, type AreaPicks, type Answers } from '../core/match';
 import type { Election } from '../core/types';
-import { elections } from '../data';
+import { allElections, elections } from '../data';
 import { CheatSheet } from './CheatSheet';
 import { Quiz } from './Quiz';
 import { Results } from './Results';
 import { clearProgress, loadProgress, saveProgress } from './storage';
 
-type Screen = 'home' | 'party' | 'quiz' | 'results' | 'print';
+type Screen = 'home' | 'party' | 'areas' | 'quiz' | 'results' | 'print';
+
+// Add ?drafts to the URL to preview elections whose research isn't reviewed yet.
+const showDrafts = typeof location !== 'undefined' && new URLSearchParams(location.search).has('drafts');
+const today = new Date().toISOString().slice(0, 10);
+
+/** The next setup screen a voter still needs before the quiz. */
+function nextScreen(e: Election, party: string | undefined, areas: AreaPicks | undefined): Screen {
+  if (e.type === 'primary' && party === undefined) return 'party';
+  if (areas === undefined && areaOptions(e).length > 0) return 'areas';
+  return 'quiz';
+}
 
 export function App() {
   const [screen, setScreen] = useState<Screen>('home');
   const [election, setElection] = useState<Election | null>(null);
   const [party, setParty] = useState<string | undefined>();
+  const [areas, setAreas] = useState<AreaPicks | undefined>();
   const [answers, setAnswers] = useState<Answers>({});
 
-  const races = useMemo(() => (election ? racesForVoter(election, party) : []), [election, party]);
+  const races = useMemo(() => (election ? racesForVoter(election, party, areas) : []), [election, party, areas]);
 
   useEffect(() => {
-    if (election) saveProgress(election.id, { party, answers });
-  }, [election, party, answers]);
+    if (election) saveProgress(election.id, { party, areas, answers });
+  }, [election, party, areas, answers]);
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -29,16 +41,18 @@ export function App() {
     const saved = loadProgress(e.id);
     setElection(e);
     setParty(saved.party);
+    setAreas(saved.areas);
     setAnswers(saved.answers);
-    setScreen(e.type === 'primary' && !saved.party ? 'party' : 'quiz');
+    setScreen(nextScreen(e, saved.party, saved.areas));
   };
 
   const startOver = () => {
     if (!election) return;
     clearProgress(election.id);
     setParty(undefined);
+    setAreas(undefined);
     setAnswers({});
-    setScreen(election.type === 'primary' ? 'party' : 'quiz');
+    setScreen(nextScreen(election, undefined, undefined));
   };
 
   return (
@@ -56,6 +70,12 @@ export function App() {
         {election?.status === 'sample' && screen !== 'home' && (
           <p className="notice no-print">Sample data: these candidates and positions are fictional.</p>
         )}
+        {election?.status === 'draft' && screen !== 'home' && (
+          <p className="notice no-print">Draft research: not yet reviewed. Check the sources before relying on it.</p>
+        )}
+        {election && election.date < today && screen !== 'home' && (
+          <p className="notice no-print">This election is over. It's kept here for testing and to show how the app works.</p>
+        )}
 
         {screen === 'home' && <Home onPick={start} />}
 
@@ -63,7 +83,20 @@ export function App() {
           <PartyPick
             election={election}
             onPick={(p) => {
-              setParty(p);
+              // '' records "unaffiliated" so the party screen isn't shown again.
+              const picked = p ?? '';
+              setParty(picked);
+              setScreen(nextScreen(election, picked, areas));
+            }}
+          />
+        )}
+
+        {screen === 'areas' && election && (
+          <AreaPick
+            election={election}
+            initial={areas ?? {}}
+            onDone={(picks) => {
+              setAreas(picks);
               setScreen('quiz');
             }}
           />
@@ -75,7 +108,7 @@ export function App() {
             answers={answers}
             onChange={setAnswers}
             onDone={() => setScreen('results')}
-            onExit={() => setScreen(election.type === 'primary' ? 'party' : 'home')}
+            onExit={() => setScreen(areaOptions(election).length ? 'areas' : election.type === 'primary' ? 'party' : 'home')}
           />
         )}
 
@@ -105,12 +138,14 @@ function Home({ onPick }: { onPick: (e: Election) => void }) {
       </p>
       <h2>Pick an election</h2>
       <ul className="plain election-list">
-        {elections.map((e) => (
+        {(showDrafts ? [...allElections].sort((a, b) => a.date.localeCompare(b.date)) : elections).map((e) => (
           <li key={e.id}>
             <button className="card election" onClick={() => onPick(e)}>
               <span className="election-name">
                 {e.name}
                 {e.status === 'sample' && <span className="badge">Sample</span>}
+                {e.status === 'draft' && <span className="badge">Draft</span>}
+                {e.date < today && <span className="badge">Past</span>}
               </span>
               <span className="muted small">
                 {e.state} ·{' '}
@@ -144,6 +179,47 @@ function PartyPick({ election, onPick }: { election: Election; onPick: (party: s
           <span className="muted small"> (nonpartisan races only)</span>
         </button>
       </div>
+    </section>
+  );
+}
+
+/** District value that matches no race, e.g. for voters who live outside every city. */
+const NONE = 'none';
+
+function AreaPick({ election, initial, onDone }: { election: Election; initial: AreaPicks; onDone: (picks: AreaPicks) => void }) {
+  const options = areaOptions(election);
+  const [picks, setPicks] = useState<AreaPicks>(initial);
+
+  return (
+    <section>
+      <h2>Which districts are you in?</h2>
+      <p className="muted">
+        Some races only appear on part of the ballot. {election.areaHelp ?? 'Your sample ballot or voter registration lists your districts.'}{' '}
+        If you're not sure, leave it on "Not sure" and you'll see every option.
+      </p>
+      <div className="card">
+        {options.map(({ type, names }) => (
+          <label key={type} className="area-field">
+            <span className="small">{type}</span>
+            <select
+              value={picks[type] ?? ''}
+              onChange={(ev) => {
+                const next = { ...picks };
+                if (ev.target.value) next[type] = ev.target.value;
+                else delete next[type];
+                setPicks(next);
+              }}
+            >
+              <option value="">Not sure (show all)</option>
+              {names.map((n) => (
+                <option key={n} value={n}>{n}</option>
+              ))}
+              <option value={NONE}>None of these</option>
+            </select>
+          </label>
+        ))}
+      </div>
+      <button className="primary" onClick={() => onDone(picks)}>Continue</button>
     </section>
   );
 }

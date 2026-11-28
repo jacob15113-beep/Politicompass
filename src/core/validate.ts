@@ -20,6 +20,7 @@ export function validateElection(e: Election): string[] {
     raceIds.add(race.id);
     if (race.party && !e.parties?.includes(race.party)) problems.push(r(`party "${race.party}" not in election parties`));
     if (race.candidates.length === 0) problems.push(r('no candidates'));
+    if (race.area && (!race.area.type.trim() || !race.area.name.trim())) problems.push(r('area needs a type and name'));
 
     const candidateIds = new Set<string>();
     for (const c of race.candidates) {

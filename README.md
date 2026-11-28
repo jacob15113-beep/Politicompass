@@ -22,7 +22,10 @@ npm install
 npm run dev      # local dev server
 npm test         # matching logic + data validation
 npm run build    # production build into dist/
+npm run report   # research gaps: candidates needing a deep dive, validation problems
 ```
+
+Draft elections are hidden in the app. Add `?drafts` to the URL to preview them.
 
 ## Layout
 

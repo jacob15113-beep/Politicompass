@@ -36,7 +36,9 @@ export function CheatSheet({ election, races, answers, onBack }: Props) {
         <tbody>
           {races.map((race) => {
             let best = '—';
-            if (race.statements.length > 0) {
+            if (race.candidates.length === 1) {
+              best = `Unopposed: ${race.candidates[0].name}`;
+            } else if (race.statements.length > 0) {
               const top = matchRace(race, answers).matches[0];
               if (top?.score != null) {
                 const c = race.candidates.find((x) => x.id === top.candidateId)!;

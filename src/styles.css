@@ -122,6 +122,15 @@ button.brand { border: none; background: none; font-weight: 700; font-size: 1.15
 .election { display: flex; flex-direction: column; gap: 4px; }
 .election-name { font-weight: 600; }
 .choice { font-weight: 600; }
+.area-field { display: flex; flex-direction: column; gap: 4px; margin: 8px 0 14px; }
+.area-field select {
+  font: inherit;
+  color: inherit;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px;
+}
 
 /* Quiz */
 .progress { height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }

@@ -1,10 +1,12 @@
-import type { Answers } from '../core/match';
+import type { AreaPicks, Answers } from '../core/match';
 
 // Answers stay on this device only. Storage can be unavailable (private
 // browsing, blocked site data), so every access is wrapped and optional.
 
 export interface SavedProgress {
   party?: string;
+  /** District picks; undefined until the voter has seen the district screen. */
+  areas?: AreaPicks;
   answers: Answers;
 }
 

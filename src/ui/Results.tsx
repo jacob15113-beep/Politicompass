@@ -38,7 +38,7 @@ function RaceResultCard({ race, answers }: { race: Race; answers: Answers }) {
           {race.candidates.map((c) => (
             <li key={c.id} className="candidate-info">
               <CandidateName candidate={c} />
-              {c.bio && <p className="small">{c.bio}</p>}
+              <CandidateDetails candidate={c} />
             </li>
           ))}
         </ul>
@@ -60,6 +60,37 @@ function RaceResultCard({ race, answers }: { race: Race; answers: Answers }) {
         ))}
       </ol>
     </article>
+  );
+}
+
+/** Bio, website, background sources and deep-dive note for one candidate. */
+function CandidateDetails({ candidate }: { candidate: Candidate }) {
+  return (
+    <>
+      {candidate.bio && <p className="small">{candidate.bio}</p>}
+      {candidate.sources?.length ? (
+        <p className="small muted">
+          Background:{' '}
+          {candidate.sources.map((s, i) => (
+            <span key={s.url}>
+              {i > 0 && ', '}
+              <a href={s.url} target="_blank" rel="noreferrer">{s.title}</a>
+            </span>
+          ))}
+        </p>
+      ) : null}
+      {candidate.deepDive && (
+        <p className="small deep-dive">
+          <strong>Extra research:</strong> {candidate.deepDive.summary}{' '}
+          <span className="muted">Also checked: {candidate.deepDive.checked.join(', ')}.</span>
+        </p>
+      )}
+      {candidate.website && (
+        <p className="small">
+          <a href={candidate.website} target="_blank" rel="noreferrer">Campaign website</a>
+        </p>
+      )}
+    </>
   );
 }
 
@@ -98,18 +129,7 @@ function MatchRow({ race, match }: { race: Race; match: CandidateMatch }) {
 
       {open && (
         <div className="breakdown">
-          {candidate.bio && <p className="small">{candidate.bio}</p>}
-          {candidate.deepDive && (
-            <p className="small deep-dive">
-              <strong>Limited public record.</strong> {candidate.deepDive.summary}{' '}
-              <span className="muted">Also checked: {candidate.deepDive.checked.join(', ')}.</span>
-            </p>
-          )}
-          {candidate.website && (
-            <p className="small">
-              <a href={candidate.website} target="_blank" rel="noreferrer">Campaign website</a>
-            </p>
-          )}
+          <CandidateDetails candidate={candidate} />
           {match.comparisons.map((c) => {
             const statement = race.statements.find((s) => s.id === c.statementId)!;
             const position = statement.positions[candidate.id];
