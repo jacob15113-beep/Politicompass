@@ -1,0 +1,74 @@
+{
+  "id": "sample-primary",
+  "name": "Sample Primary Election (fictional)",
+  "state": "KY",
+  "date": "2027-05-18",
+  "type": "primary",
+  "status": "sample",
+  "parties": ["Party A", "Party B"],
+  "notes": "Every candidate, party and position here is made up for testing the app. Kentucky has closed primaries: you only see your registered party's races.",
+  "races": [
+    {
+      "id": "ag-party-a",
+      "office": "Attorney General (Party A primary)",
+      "kind": "candidate",
+      "party": "Party A",
+      "description": "The state's chief lawyer: represents the state in court and enforces consumer protection laws.",
+      "candidates": [
+        { "id": "ward", "name": "Casey Ward", "party": "Party A" },
+        { "id": "simmons", "name": "Riley Simmons", "party": "Party A" }
+      ],
+      "statements": [
+        {
+          "id": "ag-a-opioid",
+          "topic": "Public safety",
+          "text": "Opioid settlement money should mostly go to treatment programs rather than law enforcement.",
+          "positions": {
+            "ward": { "stance": 2, "confidence": "high", "summary": "Pledged most settlement funds to treatment.", "sources": [] },
+            "simmons": { "stance": -1, "confidence": "medium", "summary": "Wants a larger share for drug enforcement.", "sources": [] }
+          }
+        },
+        {
+          "id": "ag-a-federal",
+          "topic": "Federal relations",
+          "text": "The attorney general should frequently sue the federal government over policies the state opposes.",
+          "positions": {
+            "ward": { "stance": -1, "confidence": "medium", "summary": "Says lawsuits should be a last resort.", "sources": [] },
+            "simmons": { "stance": 1, "confidence": "medium", "summary": "Supports challenging federal rules in court.", "sources": [] }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag-party-b",
+      "office": "Attorney General (Party B primary)",
+      "kind": "candidate",
+      "party": "Party B",
+      "description": "The state's chief lawyer: represents the state in court and enforces consumer protection laws.",
+      "candidates": [
+        { "id": "patel", "name": "Jamie Patel", "party": "Party B" },
+        { "id": "moreau", "name": "Taylor Moreau", "party": "Party B" }
+      ],
+      "statements": [
+        {
+          "id": "ag-b-scams",
+          "topic": "Consumer protection",
+          "text": "The attorney general's office should hire more staff to investigate scams targeting seniors.",
+          "positions": {
+            "patel": { "stance": 2, "confidence": "high", "summary": "Proposes a new elder fraud unit.", "sources": [] },
+            "moreau": { "stance": 0, "confidence": "low", "summary": "Supports the goal but has not committed to new hiring.", "sources": [] }
+          }
+        },
+        {
+          "id": "ag-b-death-penalty",
+          "topic": "Criminal justice",
+          "text": "The state should keep the death penalty.",
+          "positions": {
+            "patel": { "stance": 1, "confidence": "medium", "summary": "Supports it for the most serious crimes.", "sources": [] },
+            "moreau": { "stance": -2, "confidence": "high", "summary": "Supports abolishing it.", "sources": [] }
+          }
+        }
+      ]
+    }
+  ]
+}

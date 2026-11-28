@@ -1,0 +1,136 @@
+{
+  "id": "sample-general",
+  "name": "Sample General Election (fictional)",
+  "state": "KY",
+  "date": "2027-11-02",
+  "type": "general",
+  "status": "sample",
+  "notes": "Every candidate, party and position here is made up for testing the app. It is not real election information.",
+  "races": [
+    {
+      "id": "governor",
+      "office": "Governor",
+      "kind": "candidate",
+      "description": "Leads the state's executive branch: signs or vetoes bills, proposes the state budget and appoints many officials.",
+      "candidates": [
+        { "id": "rivera", "name": "Dana Rivera", "party": "Party A", "bio": "Former state treasurer." },
+        { "id": "okafor", "name": "Sam Okafor", "party": "Party B", "incumbent": true, "bio": "Current governor." },
+        { "id": "lindqvist", "name": "Erin Lindqvist", "party": "Independent", "bio": "Small-business owner." }
+      ],
+      "statements": [
+        {
+          "id": "gov-teacher-pay",
+          "topic": "Education",
+          "text": "The state should raise teacher salaries, even if it means cutting spending elsewhere.",
+          "positions": {
+            "rivera": { "stance": 2, "confidence": "high", "summary": "Has called a teacher raise her top budget priority.", "sources": [{ "url": "https://example.com/rivera-education", "title": "Rivera education plan (fictional)", "accessed": "2026-11-28" }] },
+            "okafor": { "stance": 0, "confidence": "medium", "summary": "Supports raises only if revenue grows; opposes cuts to pay for them.", "sources": [{ "url": "https://example.com/okafor-budget", "title": "Okafor budget address (fictional)", "accessed": "2026-11-28" }] },
+            "lindqvist": { "stance": 1, "confidence": "medium", "summary": "Supports raises funded by trimming administrative costs.", "sources": [{ "url": "https://example.com/lindqvist-forum", "title": "Candidate forum (fictional)", "accessed": "2026-11-28" }] }
+          }
+        },
+        {
+          "id": "gov-income-tax",
+          "topic": "Taxes",
+          "text": "The state income tax should be phased out completely.",
+          "context": "The state currently has a flat income tax that funds a large share of the budget.",
+          "positions": {
+            "rivera": { "stance": -2, "confidence": "high", "summary": "Opposes phasing out the income tax, citing school and road funding.", "sources": [{ "url": "https://example.com/rivera-tax", "title": "Rivera debate remarks (fictional)", "accessed": "2026-11-28" }] },
+            "okafor": { "stance": 2, "confidence": "high", "summary": "Signed the first stage of an income tax phase-out.", "sources": [{ "url": "https://example.com/okafor-tax", "title": "Bill signing statement (fictional)", "accessed": "2026-11-28" }] },
+            "lindqvist": { "stance": 1, "confidence": "low", "summary": "Said she 'leans toward' a phase-out but has no detailed plan.", "sources": [{ "url": "https://example.com/lindqvist-interview", "title": "Radio interview (fictional)", "accessed": "2026-11-28" }] }
+          }
+        },
+        {
+          "id": "gov-broadband",
+          "topic": "Infrastructure",
+          "text": "The state should spend public money to bring high-speed internet to rural areas.",
+          "positions": {
+            "rivera": { "stance": 2, "confidence": "high", "summary": "Proposes a state broadband fund.", "sources": [{ "url": "https://example.com/rivera-broadband", "title": "Rivera rural plan (fictional)", "accessed": "2026-11-28" }] },
+            "okafor": { "stance": 1, "confidence": "high", "summary": "Expanded a grant program for private providers.", "sources": [{ "url": "https://example.com/okafor-broadband", "title": "Press release (fictional)", "accessed": "2026-11-28" }] },
+            "lindqvist": { "stance": null, "summary": "No public statement found.", "sources": [] }
+          }
+        },
+        {
+          "id": "gov-sports-betting-revenue",
+          "topic": "Budget",
+          "text": "Revenue from sports betting should be set aside for addiction treatment programs.",
+          "positions": {
+            "rivera": { "stance": 1, "confidence": "medium", "summary": "Supports dedicating part of the revenue to treatment.", "sources": [{ "url": "https://example.com/rivera-health", "title": "Rivera health plan (fictional)", "accessed": "2026-11-28" }] },
+            "okafor": { "stance": -1, "confidence": "medium", "summary": "Prefers the revenue go to the general fund.", "sources": [{ "url": "https://example.com/okafor-betting", "title": "News interview (fictional)", "accessed": "2026-11-28" }] },
+            "lindqvist": { "stance": 2, "confidence": "high", "summary": "Made this a central campaign promise.", "sources": [{ "url": "https://example.com/lindqvist-site", "title": "Campaign website (fictional)", "accessed": "2026-11-28" }] }
+          }
+        }
+      ]
+    },
+    {
+      "id": "school-board-d3",
+      "office": "Sample County Board of Education, District 3",
+      "kind": "candidate",
+      "description": "Nonpartisan seat. The board hires the superintendent, approves the district budget and sets school policy.",
+      "candidates": [
+        { "id": "hale", "name": "Jordan Hale", "bio": "Parent and PTA treasurer." },
+        { "id": "nguyen", "name": "Priya Nguyen", "incumbent": true, "bio": "Retired principal, serving first term." }
+      ],
+      "statements": [
+        {
+          "id": "sb-start-time",
+          "topic": "Schedules",
+          "text": "High school should start later in the morning, even if bus routes have to change.",
+          "positions": {
+            "hale": { "stance": -1, "confidence": "medium", "summary": "Worried about bus costs and after-school jobs.", "sources": [{ "url": "https://example.com/hale-questionnaire", "title": "Voter guide questionnaire (fictional)", "accessed": "2026-11-28" }] },
+            "nguyen": { "stance": 2, "confidence": "high", "summary": "Voted for a study on later start times.", "sources": [{ "url": "https://example.com/board-minutes", "title": "Board meeting minutes (fictional)", "accessed": "2026-11-28" }] }
+          }
+        },
+        {
+          "id": "sb-phones",
+          "topic": "Classroom",
+          "text": "Students should not be allowed to use phones at all during the school day.",
+          "positions": {
+            "hale": { "stance": 2, "confidence": "high", "summary": "Supports a full-day phone ban.", "sources": [{ "url": "https://example.com/hale-questionnaire", "title": "Voter guide questionnaire (fictional)", "accessed": "2026-11-28" }] },
+            "nguyen": { "stance": null, "summary": "Has not taken a public position.", "sources": [] }
+          }
+        }
+      ]
+    },
+    {
+      "id": "district-judge",
+      "office": "District Judge, Sample District",
+      "kind": "judicial",
+      "description": "Nonpartisan. Hears misdemeanors, traffic cases, small claims and preliminary hearings. Judicial candidates generally can't promise how they'll rule, so this race shows background information instead of questions.",
+      "candidates": [
+        { "id": "brooks", "name": "Alex Brooks", "bio": "Assistant county attorney for 12 years." },
+        { "id": "castillo", "name": "Morgan Castillo", "bio": "Private practice attorney focusing on family law for 9 years." }
+      ],
+      "statements": []
+    },
+    {
+      "id": "amendment-1",
+      "office": "Constitutional Amendment 1",
+      "kind": "measure",
+      "description": "Would require the legislature to hold a public hearing before any new tax takes effect.",
+      "candidates": [
+        { "id": "yes", "name": "Yes", "bio": "A YES vote adds the hearing requirement to the state constitution." },
+        { "id": "no", "name": "No", "bio": "A NO vote leaves the constitution unchanged." }
+      ],
+      "statements": [
+        {
+          "id": "am1-hearing",
+          "topic": "Government",
+          "text": "Lawmakers should be required to hold a public hearing before any new tax takes effect.",
+          "positions": {
+            "yes": { "stance": 2, "confidence": "high", "summary": "This is exactly what the amendment does.", "sources": [] },
+            "no": { "stance": -1, "confidence": "high", "summary": "Voting no keeps hearings optional.", "sources": [] }
+          }
+        },
+        {
+          "id": "am1-constitution",
+          "topic": "Government",
+          "text": "Rules like this belong in the state constitution rather than in regular law.",
+          "positions": {
+            "yes": { "stance": 1, "confidence": "high", "summary": "The amendment puts the rule in the constitution.", "sources": [] },
+            "no": { "stance": -1, "confidence": "high", "summary": "Opponents argue the legislature could pass this as an ordinary law.", "sources": [] }
+          }
+        }
+      ]
+    }
+  ]
+}

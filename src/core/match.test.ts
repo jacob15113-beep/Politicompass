@@ -1,0 +1,105 @@
+import { describe, expect, it } from 'vitest';
+import { agreement, matchCandidate, matchRace, racesForVoter, type Answers } from './match';
+import type { Election, Race } from './types';
+
+const race: Race = {
+  id: 'r',
+  office: 'Test office',
+  kind: 'candidate',
+  description: '',
+  candidates: [
+    { id: 'a', name: 'A' },
+    { id: 'b', name: 'B' },
+    { id: 'c', name: 'C' },
+  ],
+  statements: [
+    {
+      id: 's1',
+      topic: 't',
+      text: 'one',
+      positions: {
+        a: { stance: 2, confidence: 'high', summary: 'x', sources: [] },
+        b: { stance: -2, confidence: 'high', summary: 'x', sources: [] },
+        c: { stance: null, summary: 'unknown', sources: [] },
+      },
+    },
+    {
+      id: 's2',
+      topic: 't',
+      text: 'two',
+      positions: {
+        a: { stance: 1, confidence: 'high', summary: 'x', sources: [] },
+        b: { stance: 1, confidence: 'low', summary: 'x', sources: [] },
+        c: { stance: null, summary: 'unknown', sources: [] },
+      },
+    },
+  ],
+};
+
+describe('agreement', () => {
+  it('is 1 for identical stances and 0 for opposite ends', () => {
+    expect(agreement(2, 2)).toBe(1);
+    expect(agreement(-2, 2)).toBe(0);
+    expect(agreement(0, 1)).toBe(0.75);
+  });
+});
+
+describe('matchCandidate', () => {
+  const answers: Answers = { s1: { stance: 2, importance: 2 }, s2: { stance: 1, importance: 1 } };
+
+  it('scores a perfect match as 100', () => {
+    const m = matchCandidate(race, 'a', answers);
+    expect(m.score).toBe(100);
+    expect(m.compared).toBe(2);
+    expect(m.lowCoverage).toBe(false);
+  });
+
+  it('weights by importance and confidence', () => {
+    // s1: agreement 0, weight 2*1 = 2. s2: agreement 1, weight 1*0.5 = 0.5. → 0.5/2.5 = 20
+    expect(matchCandidate(race, 'b', answers).score).toBe(20);
+  });
+
+  it('never guesses unknown positions', () => {
+    const m = matchCandidate(race, 'c', answers);
+    expect(m.score).toBeNull();
+    expect(m.compared).toBe(0);
+    expect(m.answered).toBe(2);
+    expect(m.lowCoverage).toBe(true);
+    expect(m.comparisons.every((c) => c.agreement === null)).toBe(true);
+  });
+
+  it('ignores skipped statements', () => {
+    const m = matchCandidate(race, 'b', { s2: { stance: 1, importance: 3 } });
+    expect(m.score).toBe(100);
+    expect(m.answered).toBe(1);
+    expect(m.lowCoverage).toBe(false);
+  });
+});
+
+describe('matchRace', () => {
+  it('sorts best match first and unscored candidates last', () => {
+    const result = matchRace(race, { s1: { stance: -2, importance: 3 } });
+    expect(result.matches.map((m) => m.candidateId)).toEqual(['b', 'a', 'c']);
+  });
+});
+
+describe('racesForVoter', () => {
+  const election: Election = {
+    id: 'e',
+    name: 'e',
+    state: 'KY',
+    date: '2027-05-18',
+    type: 'primary',
+    status: 'sample',
+    parties: ['P', 'Q'],
+    races: [
+      { ...race, id: 'p-race', party: 'P' },
+      { ...race, id: 'q-race', party: 'Q' },
+      { ...race, id: 'open-race' },
+    ],
+  };
+
+  it("shows only the voter's party races plus nonpartisan races", () => {
+    expect(racesForVoter(election, 'P').map((r) => r.id)).toEqual(['p-race', 'open-race']);
+  });
+});

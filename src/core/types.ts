@@ -1,0 +1,100 @@
+// Data model for elections, races, candidates and their researched positions.
+// Everything here is plain data so it can be shared with a future native app.
+
+/** Five-point agreement scale: -2 strongly disagree … +2 strongly agree. */
+export type Stance = -2 | -1 | 0 | 1 | 2;
+
+export const STANCE_LABELS: Record<Stance, string> = {
+  [-2]: 'Strongly disagree',
+  [-1]: 'Disagree',
+  [0]: 'Neutral',
+  [1]: 'Agree',
+  [2]: 'Strongly agree',
+};
+
+export const STANCES: Stance[] = [-2, -1, 0, 1, 2];
+
+export type Confidence = 'high' | 'medium' | 'low';
+
+export interface Source {
+  url: string;
+  title: string;
+  /** ISO date the source was read, e.g. "2026-11-28". */
+  accessed: string;
+}
+
+/** A candidate's researched position on one statement. */
+export interface Position {
+  /** null means the position is unknown. Never guess. */
+  stance: Stance | null;
+  /** One or two neutral sentences explaining the position, or why it is unknown. */
+  summary: string;
+  confidence?: Confidence;
+  sources: Source[];
+}
+
+export interface Candidate {
+  id: string;
+  name: string;
+  party?: string;
+  incumbent?: boolean;
+  website?: string;
+  bio?: string;
+}
+
+/** An agree/disagree statement shown to the voter. */
+export interface Statement {
+  id: string;
+  /** Short topic label, e.g. "Education". */
+  topic: string;
+  /** Neutral statement the voter rates, e.g. "The state should …". */
+  text: string;
+  /** Optional plain-language context shown under the statement. */
+  context?: string;
+  /** Keyed by candidate id. */
+  positions: Record<string, Position>;
+}
+
+export type RaceKind =
+  /** Normal race where candidates take policy positions. */
+  | 'candidate'
+  /** Judicial race: candidates usually can't state positions; show info only. */
+  | 'judicial'
+  /** Ballot measure: the "candidates" are the Yes and No options. */
+  | 'measure';
+
+export interface Race {
+  id: string;
+  office: string;
+  kind: RaceKind;
+  /** Plain-language description of what this office or measure does. */
+  description: string;
+  /** For closed primaries: only voters of this party see the race. */
+  party?: string;
+  /** How many candidates a voter may pick (default 1). */
+  voteFor?: number;
+  candidates: Candidate[];
+  statements: Statement[];
+}
+
+export type ElectionStatus =
+  /** Fictional data used for development and demos. */
+  | 'sample'
+  /** Research in progress; not shown to users by default. */
+  | 'draft'
+  /** Research checked by a person. */
+  | 'reviewed';
+
+export interface Election {
+  id: string;
+  name: string;
+  state: string;
+  /** ISO date of election day. */
+  date: string;
+  type: 'primary' | 'general' | 'special';
+  status: ElectionStatus;
+  /** Parties with a closed primary ballot (primaries only). */
+  parties?: string[];
+  notes?: string;
+  races: Race[];
+}
