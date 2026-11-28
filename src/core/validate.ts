@@ -1,3 +1,4 @@
+import { needsDeepDive } from './coverage';
 import { STANCES, type Election } from './types';
 
 /**
@@ -24,6 +25,15 @@ export function validateElection(e: Election): string[] {
     for (const c of race.candidates) {
       if (candidateIds.has(c.id)) problems.push(r(`duplicate candidate id "${c.id}"`));
       candidateIds.add(c.id);
+    }
+
+    // Low-information candidates must get a recorded deep dive before review.
+    if (e.status === 'reviewed') {
+      for (const c of race.candidates) {
+        if (needsDeepDive(race, c.id) && !c.deepDive) {
+          problems.push(r(`"${c.id}" has known positions on fewer than half the statements and no deepDive record`));
+        }
+      }
     }
 
     if (race.kind === 'judicial' && race.statements.length > 0) {

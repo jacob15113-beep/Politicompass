@@ -30,6 +30,22 @@ Avoid: opponents' ads, partisan scorecards as the only source, anonymous claims,
 - `summary`: one or two neutral sentences, no adjectives that praise or criticize.
 - Every known stance needs at least one source with the date you read it.
 
+## Deep dive for low-information candidates
+
+If a candidate has a known stance on **fewer than half** of a race's statements, do a second, harder search before
+review. Check, at minimum:
+
+- Campaign website and campaign social media (Facebook is common for local races)
+- Ballotpedia candidate survey, Vote411 / League of Women Voters guide
+- Local newspaper questionnaires and coverage (for Hardin County: The News-Enterprise)
+- Candidate forum and debate recordings or coverage; local radio/TV interviews
+- Public meeting minutes or votes, if they have held any office (city council, school board, fiscal court)
+- If still thin: contact the campaign with the race's statements as a questionnaire, and record the reply as a source
+
+Record the result on the candidate as `deepDive` (`date`, a neutral `summary`, and the kinds of sources `checked`).
+The app shows this note to voters, and the validator will not pass a `reviewed` file until every low-information
+candidate has one. Run `npm run report` to list candidates that still need a deep dive.
+
 ## Statements
 
 - 3–8 per race, only on issues where the candidates actually **differ** and that the office actually controls.

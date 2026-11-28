@@ -164,6 +164,7 @@ button.brand { border: none; background: none; font-weight: 700; font-size: 1.15
 .bar { height: 8px; background: var(--border); border-radius: 4px; overflow: hidden; }
 .bar-fill { display: block; height: 100%; background: var(--accent); }
 .breakdown { padding: 0 0 12px; }
+.deep-dive { background: var(--accent-soft); border-radius: 8px; padding: 8px 10px; }
 .comparison { border-left: 3px solid var(--border); padding: 4px 0 4px 12px; margin: 10px 0; }
 .comparison p { margin: 2px 0; }
 .statement-ref { font-style: italic; }

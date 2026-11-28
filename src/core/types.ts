@@ -40,6 +40,20 @@ export interface Candidate {
   incumbent?: boolean;
   website?: string;
   bio?: string;
+  /**
+   * Record of the extra research pass done when this candidate had known
+   * positions on fewer than half of the race's statements.
+   */
+  deepDive?: DeepDive;
+}
+
+export interface DeepDive {
+  /** ISO date the deep dive was done. */
+  date: string;
+  /** Neutral one-paragraph summary of what was found (or that little exists). */
+  summary: string;
+  /** Kinds of sources searched, e.g. "Campaign website", "Vote411 guide". */
+  checked: string[];
 }
 
 /** An agree/disagree statement shown to the voter. */

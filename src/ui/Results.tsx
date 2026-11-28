@@ -99,6 +99,12 @@ function MatchRow({ race, match }: { race: Race; match: CandidateMatch }) {
       {open && (
         <div className="breakdown">
           {candidate.bio && <p className="small">{candidate.bio}</p>}
+          {candidate.deepDive && (
+            <p className="small deep-dive">
+              <strong>Limited public record.</strong> {candidate.deepDive.summary}{' '}
+              <span className="muted">Also checked: {candidate.deepDive.checked.join(', ')}.</span>
+            </p>
+          )}
           {candidate.website && (
             <p className="small">
               <a href={candidate.website} target="_blank" rel="noreferrer">Campaign website</a>
