@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { knownShare, needsDeepDive, thinCandidates } from './coverage';
+import { knownShare, needsDeepDive, thinCandidates, websiteGaps } from './coverage';
 import { validateElection } from './validate';
 import type { Election, Race } from './types';
 
@@ -40,6 +40,25 @@ describe('deep dive rule', () => {
       ...election,
       races: [{ ...race, candidates: [race.candidates[0], { ...race.candidates[1], deepDive: { date: '2026-11-28', summary: 's', checked: ['site'] } }] }],
     };
-    expect(validateElection(withDive)).toEqual([]);
+    expect(validateElection(withDive).filter((p) => p.includes('deepDive'))).toEqual([]);
+  });
+});
+
+describe('campaign website rule', () => {
+  it('lists contested candidates with no website check', () => {
+    expect(websiteGaps(election).map((g) => g.candidateId)).toEqual(['full', 'thin']);
+  });
+
+  it('accepts a website or a dated no-website record', () => {
+    const checked: Election = {
+      ...election,
+      races: [{ ...race, candidates: [{ ...race.candidates[0], website: 'https://example.com' }, { ...race.candidates[1], noWebsiteFound: '2026-11-29' }] }],
+    };
+    expect(websiteGaps(checked)).toEqual([]);
+    expect(validateElection(checked).some((p) => p.includes('campaign website'))).toBe(false);
+  });
+
+  it('blocks review until websites are checked', () => {
+    expect(validateElection(election).some((p) => p.includes('campaign website'))).toBe(true);
   });
 });

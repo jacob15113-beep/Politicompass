@@ -7,14 +7,18 @@ These rules apply to every election data file in `src/data/elections/`. The app 
 1. **List the ballot.** Get the official candidate list from the Kentucky State Board of Elections / Secretary of State
    after the filing deadline. For county races, use the county clerk's sample ballot.
 2. **Create the file** as `src/data/elections/<id>.json` with `"status": "draft"`. Drafts are hidden from the app.
-3. **Research each candidate** (see sources below). Record every position with a source.
-4. **Write statements** for each race (see rules below).
-5. **Review.** A person checks every position against its source, then changes the status to `"reviewed"`.
-6. Run `npm test` — the data validator must pass.
+3. **Find every candidate's campaign website first.** Search for it as soon as the ballot is known and read its
+   issues / platform page before anything else. Record it as `website`. If a careful search finds none, record
+   the date as `noWebsiteFound` (a campaign Facebook page can stand in as a source, but not as `website`).
+   The validator won't pass a `reviewed` file until every candidate in a contested race has one or the other.
+4. **Research each candidate** (see sources below). Record every position with a source.
+5. **Write statements** for each race (see rules below).
+6. **Review.** A person checks every position against its source, then changes the status to `"reviewed"`.
+7. Run `npm test` — the data validator must pass.
 
 ## Sources, roughly in order of preference
 
-- The candidate's own words: campaign website, voter guide questionnaires (Vote411 / League of Women Voters,
+- The candidate's own words: **campaign website (always check first)**, voter guide questionnaires (Vote411 / League of Women Voters,
   local newspapers), debate and forum recordings, official social media.
 - Voting record for current or former officeholders (Kentucky General Assembly records, OpenStates, Congress.gov).
 - Reputable news coverage that quotes the candidate directly.

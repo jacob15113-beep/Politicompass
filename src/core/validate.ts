@@ -1,4 +1,4 @@
-import { needsDeepDive } from './coverage';
+import { needsDeepDive, needsWebsiteCheck } from './coverage';
 import { STANCES, type Election } from './types';
 
 /**
@@ -15,6 +15,9 @@ export function validateElection(e: Election): string[] {
 
   const raceIds = new Set<string>();
   for (const race of e.races) {
+    for (const c of race.candidates) {
+      if (c.website && !/^https?:\/\//.test(c.website)) problems.push(where(race.id, `bad website url for "${c.id}"`));
+    }
     const r = (msg: string) => where(race.id, msg);
     if (raceIds.has(race.id)) problems.push(r('duplicate race id'));
     raceIds.add(race.id);
@@ -26,6 +29,15 @@ export function validateElection(e: Election): string[] {
     for (const c of race.candidates) {
       if (candidateIds.has(c.id)) problems.push(r(`duplicate candidate id "${c.id}"`));
       candidateIds.add(c.id);
+    }
+
+    // Campaign websites are the first research stop for every contested candidate.
+    if (e.status === 'reviewed' && needsWebsiteCheck(race)) {
+      for (const c of race.candidates) {
+        if (!c.website && !c.noWebsiteFound) {
+          problems.push(r(`"${c.id}" has no campaign website and no noWebsiteFound date`));
+        }
+      }
     }
 
     // Low-information candidates must get a recorded deep dive before review.

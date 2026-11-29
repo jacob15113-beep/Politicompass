@@ -38,3 +38,23 @@ export function thinCandidates(election: Election): ThinCandidate[] {
       })),
   );
 }
+
+/** Contested candidate races, where every candidate's campaign website must be checked. */
+export function needsWebsiteCheck(race: Race): boolean {
+  return race.kind === 'candidate' && race.candidates.length > (race.voteFor ?? 1);
+}
+
+export interface WebsiteGap {
+  raceId: string;
+  candidateId: string;
+  name: string;
+}
+
+/** Candidates in contested races with no campaign website and no record of searching for one. */
+export function websiteGaps(election: Election): WebsiteGap[] {
+  return election.races.filter(needsWebsiteCheck).flatMap((race) =>
+    race.candidates
+      .filter((c) => !c.website && !c.noWebsiteFound)
+      .map((c) => ({ raceId: race.id, candidateId: c.id, name: c.name })),
+  );
+}

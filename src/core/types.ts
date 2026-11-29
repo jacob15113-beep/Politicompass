@@ -38,7 +38,13 @@ export interface Candidate {
   name: string;
   party?: string;
   incumbent?: boolean;
+  /** Campaign website (not a government office page or aggregator). */
   website?: string;
+  /**
+   * ISO date a search found no campaign website. Every candidate in a
+   * contested race needs either `website` or this before review.
+   */
+  noWebsiteFound?: string;
   bio?: string;
   /** Sources backing the bio and background details. */
   sources?: Source[];
