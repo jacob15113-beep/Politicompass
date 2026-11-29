@@ -18,7 +18,8 @@
           "id": "barr",
           "name": "Andy Barr",
           "party": "Republican",
-          "bio": "U.S. Representative for Kentucky's 6th Congressional District (Lexington area) since 2013; won the May 2026 Republican primary."
+          "bio": "U.S. Representative for Kentucky's 6th Congressional District (Lexington area) since 2013; won the May 2026 Republican primary.",
+          "website": "https://barrforsenate.com/"
         },
         {
           "id": "booker",
@@ -49,7 +50,8 @@
               "Ballotpedia",
               "Search for campaign website, interviews and social media"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": [
@@ -422,8 +424,15 @@
           "name": "S. Brett Guthrie",
           "party": "Republican",
           "incumbent": true,
-          "website": "https://guthrie.house.gov/",
-          "bio": "Has represented the 2nd District since 2009; chairs the House Energy and Commerce Committee."
+          "website": "https://brettguthrie.com/",
+          "bio": "Has represented the 2nd District since 2009; chairs the House Energy and Commerce Committee.",
+          "sources": [
+            {
+              "url": "https://guthrie.house.gov/",
+              "title": "Rep. Brett Guthrie official House website",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "wingfield",
@@ -450,7 +459,8 @@
               "2018 Advocate-Messenger candidate comparison",
               "Local news and forum coverage"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": [
@@ -749,7 +759,8 @@
               "title": "Senate District 10 (Kentucky Legislature)",
               "accessed": "2026-11-28"
             }
-          ]
+          ],
+          "website": "https://www.deneenkysenate.com/"
         },
         {
           "id": "gatrost",
@@ -776,7 +787,8 @@
               "Vote411",
               "Ballotpedia"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": [
@@ -964,8 +976,14 @@
               "url": "https://apps.legislature.ky.gov/Legislators/subs/House-010.html",
               "title": "House District 10 (Kentucky Legislature)",
               "accessed": "2026-11-28"
+            },
+            {
+              "url": "https://www.facebook.com/RepresentativeJoshCalloway/",
+              "title": "Josh Calloway, State Representative (Facebook)",
+              "accessed": "2026-11-29"
             }
-          ]
+          ],
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "whipple",
@@ -1353,7 +1371,8 @@
               "Vote411",
               "News-Enterprise"
             ]
-          }
+          },
+          "website": "https://joeredmon.com/"
         },
         {
           "id": "doman",
@@ -1492,7 +1511,8 @@
               "Hardin County Democrats ballot page",
               "Search for a campaign website (none found)"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": [
@@ -1773,7 +1793,8 @@
               "Local radio",
               "Search for campaign website (none found)"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "reynolds",
@@ -1906,7 +1927,8 @@
           "id": "overstreet",
           "name": "Casey Overstreet",
           "party": "Republican",
-          "bio": "Elizabethtown business co-owner who says he worked closely with the PVA office for years through mortgage lending. Won a three-way Republican primary."
+          "bio": "Elizabethtown business co-owner who says he worked closely with the PVA office for years through mortgage lending. Won a three-way Republican primary.",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "king",
@@ -1955,7 +1977,8 @@
               "Fiscal Court minutes 2025",
               "News-Enterprise magistrate race coverage"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "meinshausen",
@@ -1971,7 +1994,8 @@
               "News-Enterprise",
               "General name searches"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -1991,7 +2015,8 @@
           "name": "Kenny Saltsman",
           "party": "Democratic",
           "incumbent": true,
-          "bio": "Incumbent magistrate."
+          "bio": "Incumbent magistrate.",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2021,7 +2046,8 @@
               "Hardin Local magistrate pages",
               "News-Enterprise"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "keck",
@@ -2037,7 +2063,8 @@
               "Hardin Local magistrate pages",
               "Name searches"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2066,7 +2093,8 @@
               "Hardin Local candidate page",
               "News-Enterprise"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "leffew",
@@ -2114,7 +2142,8 @@
               "Hardin Local",
               "News-Enterprise"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "becker",
@@ -2158,7 +2187,8 @@
               "WKU Public Radio battery plant coverage",
               "News-Enterprise magistrate coverage"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "thomas",
@@ -2174,7 +2204,8 @@
               "Hardin Local magistrate pages",
               "Name searches"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2203,7 +2234,8 @@
               "News-Enterprise",
               "Hardin Local"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mapp",
@@ -2238,7 +2270,8 @@
           "id": "muse",
           "name": "Kenny Muse",
           "party": "Republican",
-          "bio": "Won the Republican primary by two votes."
+          "bio": "Won the Republican primary by two votes.",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2328,12 +2361,14 @@
         {
           "id": "myers",
           "name": "Nathan Myers",
-          "party": "Republican"
+          "party": "Republican",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "bennett",
           "name": "Sylvester Bennett",
-          "party": "Democratic"
+          "party": "Democratic",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2382,11 +2417,21 @@
       "candidates": [
         {
           "id": "thomas-l",
-          "name": "J. Larry Thomas"
+          "name": "J. Larry Thomas",
+          "noWebsiteFound": "2026-11-29",
+          "bio": "Sitting soil and water conservation district supervisor.",
+          "sources": [
+            {
+              "url": "https://eec.ky.gov/",
+              "title": "Kentucky conservation district supervisor roster (Energy and Environment Cabinet)",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "wooden",
-          "name": "Steve Wooden"
+          "name": "Steve Wooden",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2481,39 +2526,64 @@
       "candidates": [
         {
           "id": "tyler",
-          "name": "Mika Tyler"
+          "name": "Mika Tyler",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "springsteen",
-          "name": "Julia Springsteen"
+          "name": "Julia Springsteen",
+          "noWebsiteFound": "2026-11-29",
+          "sources": [
+            {
+              "url": "https://www.facebook.com/VoteSpringsteen/",
+              "title": "Julia Springsteen campaign Facebook page",
+              "accessed": "2026-11-29"
+            }
+          ],
+          "bio": "Sitting Elizabethtown City Council member."
         },
         {
           "id": "fulkerson",
-          "name": "Marty E. Fulkerson"
+          "name": "Marty E. Fulkerson",
+          "noWebsiteFound": "2026-11-29",
+          "sources": [
+            {
+              "url": "https://www.facebook.com/MartyEFulkerson/",
+              "title": "Marty E. Fulkerson campaign Facebook page",
+              "accessed": "2026-11-29"
+            }
+          ],
+          "bio": "Sitting council member; campaign slogan \"Proven Leadership… Moving Elizabethtown Forward.\""
         },
         {
           "id": "isaacs",
-          "name": "Tim Isaacs"
+          "name": "Tim Isaacs",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "jones",
-          "name": "E. Lamar Jones"
+          "name": "E. Lamar Jones",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "reesor",
-          "name": "Bryan \"Cheese\" Reesor"
+          "name": "Bryan \"Cheese\" Reesor",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "shaw",
-          "name": "Jim Shaw"
+          "name": "Jim Shaw",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "sublett",
-          "name": "Titus Sublett"
+          "name": "Titus Sublett",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "simmons",
-          "name": "Logan Simmons"
+          "name": "Logan Simmons",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2540,7 +2610,8 @@
               "Hardin Local interview",
               "Council vote searches"
             ]
-          }
+          },
+          "website": "https://www.terryowensforky.com/"
         },
         {
           "id": "murrell",
@@ -2554,7 +2625,8 @@
               "Hardin Local interview listing",
               "Council vote searches"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2572,51 +2644,83 @@
       "candidates": [
         {
           "id": "deroche",
-          "name": "Pamela J. DeRoche"
+          "name": "Pamela J. DeRoche",
+          "noWebsiteFound": "2026-11-29",
+          "sources": [
+            {
+              "url": "https://www.facebook.com/PamdeRocheforRadcliffCityCouncil",
+              "title": "Pam deRoche for Radcliff City Council (Facebook)",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "lett-jackson",
-          "name": "Aundra Lett-Jackson"
+          "name": "Aundra Lett-Jackson",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "thompson",
-          "name": "Kim Thompson"
+          "name": "Kim Thompson",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "johnson",
-          "name": "Serenity Johnson"
+          "name": "Serenity Johnson",
+          "noWebsiteFound": "2026-11-29",
+          "sources": [
+            {
+              "url": "https://www.facebook.com/SerenityForRadcliff",
+              "title": "Serenity Johnson for Radcliff City Council (Facebook)",
+              "accessed": "2026-11-29"
+            },
+            {
+              "url": "https://victoryfund.org/candidate/serenity-johnson/",
+              "title": "Serenity Johnson (LGBTQ+ Victory Fund endorsement profile)",
+              "accessed": "2026-11-29"
+            }
+          ],
+          "bio": "Says her priorities are keeping Radcliff affordable for people who live and work there, planning ahead for Hardin County's growth, and community engagement."
         },
         {
           "id": "gaskins",
-          "name": "LaQuita Y. Gaskins"
+          "name": "LaQuita Y. Gaskins",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mahanna",
-          "name": "Robert \"Bob\" Mahanna"
+          "name": "Robert \"Bob\" Mahanna",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "kennedy",
-          "name": "Lynnette Kennedy"
+          "name": "Lynnette Kennedy",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "brown",
-          "name": "Jerry Brown"
+          "name": "Jerry Brown",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "ager-booi",
-          "name": "Alyssa C. Ager-Booi"
+          "name": "Alyssa C. Ager-Booi",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mclaurin",
-          "name": "Mitchell McLaurin"
+          "name": "Mitchell McLaurin",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "crum",
-          "name": "Steve Crum"
+          "name": "Steve Crum",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "bell",
-          "name": "Maria Bell"
+          "name": "Maria Bell",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2645,7 +2749,8 @@
               "Council meeting coverage",
               "Hardin Local candidate page"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "hudson",
@@ -2678,39 +2783,48 @@
       "candidates": [
         {
           "id": "spangenberger",
-          "name": "Donna M. Spangenberger"
+          "name": "Donna M. Spangenberger",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "banks",
-          "name": "Jennifer Yvonne Banks"
+          "name": "Jennifer Yvonne Banks",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "sisco",
-          "name": "Kathleen \"Kathy\" Sisco"
+          "name": "Kathleen \"Kathy\" Sisco",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "rolwing",
-          "name": "Frances Mayo Rolwing"
+          "name": "Frances Mayo Rolwing",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "dennis",
-          "name": "Lonnie Dennis"
+          "name": "Lonnie Dennis",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "dunn",
-          "name": "Mary Dunn"
+          "name": "Mary Dunn",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mattingly",
-          "name": "Debra Mattingly"
+          "name": "Debra Mattingly",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "holmes",
-          "name": "Stan Holmes"
+          "name": "Stan Holmes",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "brown",
-          "name": "Diane M. Brown"
+          "name": "Diane M. Brown",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2737,7 +2851,8 @@
               "Hardin Local",
               "Local TV coverage"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "ciresi",
@@ -2753,7 +2868,8 @@
               "Local TV flood coverage",
               "Hardin Local"
             ]
-          }
+          },
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
@@ -2771,43 +2887,53 @@
       "candidates": [
         {
           "id": "duke",
-          "name": "Kevin M. Duke"
+          "name": "Kevin M. Duke",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "jr.",
-          "name": "Vernon \"Butch\" Curl Jr."
+          "name": "Vernon \"Butch\" Curl Jr.",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "jr.-2",
-          "name": "Edward \"Eddie\" Moore Jr."
+          "name": "Edward \"Eddie\" Moore Jr.",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "taylor",
-          "name": "Donna Taylor"
+          "name": "Donna Taylor",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "sabol",
-          "name": "Jo Annette Sabol"
+          "name": "Jo Annette Sabol",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mcvey",
-          "name": "Christopher McVey"
+          "name": "Christopher McVey",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "frost",
-          "name": "Joseph R. Frost"
+          "name": "Joseph R. Frost",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "bickel",
-          "name": "Michael A. Bickel"
+          "name": "Michael A. Bickel",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "misback",
-          "name": "Mark Misback"
+          "name": "Mark Misback",
+          "noWebsiteFound": "2026-11-29"
         },
         {
           "id": "mccreary",
-          "name": "Chuck McCreary"
+          "name": "Chuck McCreary",
+          "noWebsiteFound": "2026-11-29"
         }
       ],
       "statements": []
