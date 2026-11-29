@@ -25,7 +25,7 @@
           "id": "booker",
           "name": "Charles Booker",
           "party": "Democratic",
-          "website": "https://charlesbooker.org/issues/",
+          "website": "https://charlesbookerky.org/",
           "bio": "Former Kentucky state representative from Louisville and the 2022 Democratic U.S. Senate nominee; won the May 2026 Democratic primary."
         },
         {
@@ -425,11 +425,16 @@
           "party": "Republican",
           "incumbent": true,
           "website": "https://brettguthrie.com/",
-          "bio": "Has represented the 2nd District since 2009; chairs the House Energy and Commerce Committee.",
+          "bio": "Has represented the 2nd District since 2009 and chairs the House Energy and Commerce Committee. West Point graduate and Army veteran (101st Airborne Division); formerly vice president of Trace Die Cast, a Bowling Green auto parts manufacturer, and a Kentucky state senator.",
           "sources": [
             {
               "url": "https://guthrie.house.gov/",
               "title": "Rep. Brett Guthrie official House website",
+              "accessed": "2026-11-29"
+            },
+            {
+              "url": "https://brettguthrie.com/meet-brett/",
+              "title": "Meet Brett (Guthrie for Congress)",
               "accessed": "2026-11-29"
             }
           ]
@@ -439,7 +444,14 @@
           "name": "Megan Wingfield",
           "party": "Democratic",
           "website": "https://www.wingfieldforcongress.com/",
-          "bio": "Auto mechanic, caregiver and community activist from Bowling Green; won the May 2026 Democratic primary."
+          "bio": "Auto mechanic with an automotive technology degree from Southcentral Kentucky Community and Technical College, caregiver and community activist from Bowling Green; won the May 2026 Democratic primary.",
+          "sources": [
+            {
+              "url": "https://www.wingfieldforcongress.com/about-megan",
+              "title": "Megan's Story (Wingfield for Congress)",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "loecken",
@@ -561,12 +573,17 @@
             "guthrie": {
               "stance": 2,
               "confidence": "medium",
-              "summary": "Voted for a proposed national ban on abortion after 20 weeks (with exceptions), according to a compiled voting record.",
+              "summary": "Voted for a proposed national ban on abortion after 20 weeks (with exceptions), according to a compiled voting record; his campaign describes him as \"100% pro-life\" and endorsed by the National Right to Life Committee.",
               "sources": [
                 {
                   "url": "https://ontheissues.org/House/Brett_Guthrie_Abortion.htm",
                   "title": "Brett Guthrie on Abortion (OnTheIssues)",
                   "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://brettguthrie.com/meet-brett/",
+                  "title": "Meet Brett (Guthrie for Congress)",
+                  "accessed": "2026-11-29"
                 }
               ]
             },
@@ -747,7 +764,7 @@
           "name": "Matt Deneen",
           "party": "Republican",
           "incumbent": true,
-          "bio": "Republican from Elizabethtown; has represented Senate District 10 since January 2023. Listed as a retired educator.",
+          "bio": "Republican from Elizabethtown; has represented Senate District 10 since January 2023. Former educator, coach and school administrator, twice elected to the Elizabethtown City Council, and CEO of a rental property company (Deneen Properties LLC).",
           "sources": [
             {
               "url": "https://ballotpedia.org/Matthew_Deneen",
@@ -758,6 +775,11 @@
               "url": "https://apps.legislature.ky.gov/Legislators/subs/Sen-10.html",
               "title": "Senate District 10 (Kentucky Legislature)",
               "accessed": "2026-11-28"
+            },
+            {
+              "url": "https://www.deneenkysenate.com/",
+              "title": "Matt Deneen, Kentucky State Senate 10th District (campaign site)",
+              "accessed": "2026-11-29"
             }
           ],
           "website": "https://www.deneenkysenate.com/"
@@ -990,12 +1012,17 @@
           "name": "John B. Whipple",
           "party": "Democratic",
           "website": "https://www.whipple.run/",
-          "bio": "Veteran and retired teacher who says he worked 14 years in the state energy office; ran against Calloway in 2022 and 2024.",
+          "bio": "Retired Army veteran (infantryman, paratrooper and Russian linguist) who became an eighth-grade social studies teacher in Breckinridge County through Troops to Teachers and served twice on the Kentucky Education Association state board. Says he worked 14 years in the state energy office; ran against Calloway in 2022 and 2024.",
           "sources": [
             {
               "url": "https://ballotpedia.org/John_Whipple",
               "title": "John Whipple (Ballotpedia)",
               "accessed": "2026-11-28"
+            },
+            {
+              "url": "https://www.whipple.run/vision",
+              "title": "My Vision (Whipple campaign)",
+              "accessed": "2026-11-29"
             }
           ],
           "deepDive": {
@@ -1034,8 +1061,14 @@
             },
             "whipple": {
               "stance": null,
-              "summary": "Says he will \"protect public education\"; no statement specifically on private-school funding found.",
-              "sources": []
+              "summary": "Says \"This is what we should be focused on, not debating vouchers\" when calling for more public school funding, but doesn't state a position on vouchers or tax credits.",
+              "sources": [
+                {
+                  "url": "https://www.whipple.run/vision",
+                  "title": "My Vision (Whipple campaign)",
+                  "accessed": "2026-11-29"
+                }
+              ]
             }
           }
         },
@@ -1113,18 +1146,18 @@
             },
             "whipple": {
               "stance": 2,
-              "confidence": "medium",
-              "summary": "Calls for fully funded schools and proposed STEM teacher stipends in 2022.",
+              "confidence": "high",
+              "summary": "Calls the failure to adequately fund public schools his top concern and says state SEEK school funding should be raised by 15%.",
               "sources": [
                 {
-                  "url": "https://www.whipple.run/",
-                  "title": "The 10th District Project (Whipple campaign)",
-                  "accessed": "2026-11-28"
+                  "url": "https://www.whipple.run/vision",
+                  "title": "My Vision (Whipple campaign)",
+                  "accessed": "2026-11-29"
                 },
                 {
-                  "url": "https://kyscience.org/2022_candidate_surveys.php",
-                  "title": "2022 Candidate Surveys (Kentucky Academy of Science)",
-                  "accessed": "2026-11-28"
+                  "url": "https://www.whipple.run/blog",
+                  "title": "Blog (Whipple campaign)",
+                  "accessed": "2026-11-29"
                 }
               ]
             }
@@ -1353,12 +1386,17 @@
           "id": "redmon",
           "name": "Joseph Redmon",
           "party": "Republican",
-          "bio": "Republican from Brandenburg who won a four-way primary for this open seat (Meade County and part of Hardin County).",
+          "bio": "Republican from the Doe Valley area of Meade County who won a four-way primary for this open seat (Meade County and part of Hardin County). U.S. Army veteran with 24 years on active duty, including service in Kuwait, Iraq and Afghanistan; holds bachelor's and master's degrees in government from the University of Louisville.",
           "sources": [
             {
               "url": "https://www.ballotready.org/people/joseph-redmon",
               "title": "Joseph Redmon (BallotReady)",
               "accessed": "2026-11-28"
+            },
+            {
+              "url": "https://joeredmon.com/meet-joe-redmon/",
+              "title": "Meet Joe Redmon (campaign site)",
+              "accessed": "2026-11-29"
             }
           ],
           "deepDive": {
@@ -1379,7 +1417,7 @@
           "name": "Susan C. Doman",
           "party": "Democratic",
           "website": "https://www.susandoman.com/",
-          "bio": "Meade County Planning and Zoning commissioner. Her campaign says she taught at the Army Command and General Staff College and advised the commanding general of U.S. Army North.",
+          "bio": "Meade County Planning and Zoning commissioner since 2022. Navy veteran who worked at a nuclear power plant and then spent about two decades in the U.S. Foreign Service; her campaign says she taught at the Army Command and General Staff College and advised the commanding general of U.S. Army North.",
           "sources": [
             {
               "url": "https://www.susandoman.com/about",
@@ -1410,9 +1448,14 @@
           "positions": {
             "redmon": {
               "stance": 2,
-              "confidence": "medium",
-              "summary": "Calls the legislature's move toward eliminating the income tax a good thing.",
+              "confidence": "high",
+              "summary": "His campaign site says the legislature's move toward eliminating the income tax is a good thing and that property taxes should be reduced next.",
               "sources": [
+                {
+                  "url": "https://joeredmon.com/priorities/",
+                  "title": "Priorities (Joe Redmon campaign)",
+                  "accessed": "2026-11-29"
+                },
                 {
                   "url": "https://www.ballotready.org/people/joseph-redmon",
                   "title": "Joseph Redmon (BallotReady)",
@@ -1492,7 +1535,14 @@
           "party": "Republican",
           "incumbent": true,
           "website": "https://keithtaulforhardin.com/",
-          "bio": "Judge/Executive since January 2023. Ran for a second term on the county's 2030 Roadmap: public safety, transparency and efficiency, economic development and infrastructure, and community improvement."
+          "bio": "Judge/Executive since January 2023. Eighth-generation Hardin County farmer and agricultural engineer (University of Kentucky) who spent about 35 years in manufacturing and process-improvement work. Ran for a second term on the county's 2030 Roadmap: public safety, transparency and efficiency, economic development and infrastructure, and community improvement.",
+          "sources": [
+            {
+              "url": "https://keithtaulforhardin.com/about-keith/",
+              "title": "About Keith (Keith Taul campaign)",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "duvall",
@@ -1524,8 +1574,8 @@
           "positions": {
             "taul": {
               "stance": 2,
-              "confidence": "high",
-              "summary": "His campaign lists property tax cuts as a priority and points to the rate dropping since 2023.",
+              "confidence": "medium",
+              "summary": "His campaign highlights a 7% county property tax rate cut since 2023 as a result of his term; the campaign site does not state a pledge to keep lowering the rate.",
               "sources": [
                 {
                   "url": "https://keithtaulforhardin.com/hardin-county-issues/",
@@ -1585,12 +1635,17 @@
             "taul": {
               "stance": 2,
               "confidence": "high",
-              "summary": "His 2026-27 budget proposal set aside money for emergency services projects mainly in Glendale, including a new fire/EMS station.",
+              "summary": "His 2026-27 budget proposal set aside money for emergency services projects mainly in Glendale; his campaign highlights $6.5 million in state funding secured for a new emergency services building (fire, EMS, air ambulance, sheriff) on 16 acres in Glendale.",
               "sources": [
                 {
                   "url": "https://www.hardincountyky.gov/623/JudgeExecutives-Fiscal-Year-20262027-Pro",
                   "title": "Judge/Executive's Budget Proposal 2026-2027 (Hardin County)",
                   "accessed": "2026-11-28"
+                },
+                {
+                  "url": "https://keithtaulforhardin.com/hardin-county-issues/",
+                  "title": "Results for Hardin County (Keith Taul campaign)",
+                  "accessed": "2026-11-29"
                 }
               ]
             },
@@ -1674,14 +1729,21 @@
           "party": "Democratic",
           "incumbent": true,
           "website": "https://johnwardforsheriff.com/",
-          "bio": "Sheriff since 2015 and a former Kentucky State Police officer. Highlights more than a dozen school resource officers, an expanded K9 unit, drones and body cameras."
+          "bio": "Sheriff since 2015 (first elected in 2014). Joined the Kentucky State Police in 1986 and rose to captain, serving as a post commander. Serves on the National Sheriffs' Association board and is a past president of the Kentucky Sheriffs' Association. Highlights more than a dozen school resource officers, an expanded K9 unit, drones and body cameras.",
+          "sources": [
+            {
+              "url": "https://johnwardforsheriff.com/",
+              "title": "Elect John Ward for Hardin County Sheriff 2026 (campaign site)",
+              "accessed": "2026-11-29"
+            }
+          ]
         },
         {
           "id": "oden",
           "name": "Willie Oden",
           "party": "Republican",
           "website": "https://odenforsheriff.com/",
-          "bio": "Retired U.S. Army sergeant major from Radcliff. Plans to keep road patrol at current levels, keep deputies in schools, continue technology upgrades, support Veterans Court and start a youth Explorers program.",
+          "bio": "Retired U.S. Army sergeant major (Military Police) with 31.5 years of service; has lived in Hardin County for 27 years and was Elizabethtown Lions Club president from 2023 to 2025. Plans to keep road patrol at current levels, keep deputies in schools, continue technology upgrades, support Veterans Court and start a youth Explorers program.",
           "deepDive": {
             "date": "2026-11-28",
             "summary": "His priorities largely match current office practice (patrol, deputies in schools, technology, Veterans Court), with added focus on domestic violence and human trafficking and a youth Explorers program. No statements on immigration enforcement or treatment versus enforcement were found.",
@@ -1693,7 +1755,14 @@
               "Vote411",
               "Searches on immigration, drugs and staffing"
             ]
-          }
+          },
+          "sources": [
+            {
+              "url": "https://odenforsheriff.com/a-legacy-of-public-service/",
+              "title": "A Legacy of Public Service (Oden campaign)",
+              "accessed": "2026-11-29"
+            }
+          ]
         }
       ],
       "statements": [
@@ -1801,7 +1870,14 @@
           "name": "Robert \"Rob\" Reynolds",
           "party": "Republican",
           "website": "https://robreynoldsforjailer.com/",
-          "bio": "Military veteran and retired deputy jailer with about 19 years at the Detention Center, including as operations lieutenant. Third run for jailer; pledged \"professionalism, transparency and integrity.\""
+          "bio": "Army veteran who worked at the Hardin County Detention Center for about 19 years starting in 2000, rising to captain and director of operations; now a protective security officer for the Department of Homeland Security. Third run for jailer; pledged \"professionalism, transparency and integrity.\"",
+          "sources": [
+            {
+              "url": "https://robreynoldsforjailer.com/about/",
+              "title": "About Rob Reynolds (Reynolds campaign)",
+              "accessed": "2026-11-29"
+            }
+          ]
         }
       ],
       "statements": [
@@ -1818,12 +1894,17 @@
             "reynolds": {
               "stance": 2,
               "confidence": "medium",
-              "summary": "Platform calls for raising staffing to national association recommended levels (platform page is undated).",
+              "summary": "His 2026 platform calls for raising jail staffing to levels recommended by the American Correctional and American Jail Associations; he says other changes would raise revenue, and does not address added cost.",
               "sources": [
                 {
                   "url": "https://robreynoldsforjailer.com/platform/",
                   "title": "Rob's Platform (Reynolds campaign)",
-                  "accessed": "2026-11-28"
+                  "accessed": "2026-11-29"
+                },
+                {
+                  "url": "https://robreynoldsforjailer.com/",
+                  "title": "Rob Reynolds for Hardin County Jailer (home page, Oct. 29, 2025 campaign launch post)",
+                  "accessed": "2026-11-29"
                 }
               ]
             }
@@ -1841,13 +1922,18 @@
             },
             "reynolds": {
               "stance": 2,
-              "confidence": "medium",
-              "summary": "Proposes expanding drug treatment to about 80 beds, saying it would raise revenue and lower local taxes.",
+              "confidence": "high",
+              "summary": "His 2026 platform says he will expand drug treatment programs and expand and consolidate them to about 80 beds, saying this would raise revenue and lower local taxes.",
               "sources": [
                 {
                   "url": "https://robreynoldsforjailer.com/platform/",
                   "title": "Rob's Platform (Reynolds campaign)",
-                  "accessed": "2026-11-28"
+                  "accessed": "2026-11-29"
+                },
+                {
+                  "url": "https://robreynoldsforjailer.com/",
+                  "title": "Rob Reynolds for Hardin County Jailer (home page, Oct. 29, 2025 campaign launch post)",
+                  "accessed": "2026-11-29"
                 }
               ]
             }
@@ -2100,7 +2186,7 @@
           "id": "leffew",
           "name": "Travis Leffew",
           "party": "Democratic",
-          "bio": "Medicaid social worker who says he has managed multi-million-dollar budgets.",
+          "bio": "Medicaid social worker for more than 11 years who says he has helped manage over $20 million in Medicaid funding. University of Kentucky graduate from Monticello; runs a car-detailing business and a charity that provides suitcases to foster children.",
           "deepDive": {
             "date": "2026-11-28",
             "summary": "His campaign site and interview listing describe his background, but no specific positions on taxes, roads or growth were found.",
@@ -2111,7 +2197,14 @@
               "News-Enterprise"
             ]
           },
-          "website": "https://travis4magistrate.com/"
+          "website": "https://travis4magistrate.com/",
+          "sources": [
+            {
+              "url": "https://travis4magistrate.com/meet_travis",
+              "title": "Meet Travis (Leffew campaign)",
+              "accessed": "2026-11-29"
+            }
+          ]
         }
       ],
       "statements": []
