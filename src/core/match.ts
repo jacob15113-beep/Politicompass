@@ -24,8 +24,6 @@ export const CONFIDENCE_WEIGHT: Record<Confidence, number> = {
   low: 0.5,
 };
 
-/** Fewer compared statements than this and the match is flagged as unreliable. */
-export const MIN_COMPARED = 2;
 
 export interface StatementComparison {
   statementId: string;
@@ -43,14 +41,20 @@ export interface CandidateMatch {
   compared: number;
   /** Number of statements the voter answered in this race. */
   answered: number;
-  /** True when too few statements could be compared to trust the score. */
+  /**
+   * True when the candidate's stance is known on fewer than half of the
+   * questions the voter answered. These candidates aren't ranked.
+   */
   lowCoverage: boolean;
   comparisons: StatementComparison[];
 }
 
 export interface RaceResult {
   raceId: string;
-  /** Sorted best match first; unscored candidates last. */
+  /**
+   * Ranked candidates (enough information) best first, then candidates with
+   * limited information, then candidates with no comparable positions.
+   */
   matches: CandidateMatch[];
 }
 
@@ -89,19 +93,25 @@ export function matchCandidate(race: Race, candidateId: string, answers: Answers
     score: totalWeight > 0 ? Math.round((weighted / totalWeight) * 100) : null,
     compared,
     answered,
-    lowCoverage: compared < Math.min(MIN_COMPARED, answered),
+    lowCoverage: answered > 0 && compared * 2 < answered,
     comparisons,
   };
 }
 
+/** 0 = ranked, 1 = limited information, 2 = nothing comparable. */
+function tier(m: CandidateMatch): number {
+  if (m.score === null) return 2;
+  return m.lowCoverage ? 1 : 0;
+}
+
+/** True when the candidate has enough known positions to be ranked. */
+export function isRanked(m: CandidateMatch): boolean {
+  return tier(m) === 0;
+}
+
 export function matchRace(race: Race, answers: Answers): RaceResult {
   const matches = race.candidates.map((c) => matchCandidate(race, c.id, answers));
-  matches.sort((a, b) => {
-    if (a.score === null && b.score === null) return 0;
-    if (a.score === null) return 1;
-    if (b.score === null) return -1;
-    return b.score - a.score || b.compared - a.compared;
-  });
+  matches.sort((a, b) => tier(a) - tier(b) || (b.score ?? 0) - (a.score ?? 0) || b.compared - a.compared);
   return { raceId: race.id, matches };
 }
 

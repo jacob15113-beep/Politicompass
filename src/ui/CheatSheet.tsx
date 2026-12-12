@@ -1,4 +1,4 @@
-import { matchRace, type Answers } from '../core/match';
+import { isRanked, matchRace, type Answers } from '../core/match';
 import type { Election, Race } from '../core/types';
 
 interface Props {
@@ -39,10 +39,14 @@ export function CheatSheet({ election, races, answers, onBack }: Props) {
             if (race.candidates.length === 1) {
               best = `Unopposed: ${race.candidates[0].name}`;
             } else if (race.statements.length > 0) {
-              const top = matchRace(race, answers).matches[0];
-              if (top?.score != null) {
+              const matches = matchRace(race, answers).matches;
+              const top = matches.find(isRanked);
+              if (top) {
                 const c = race.candidates.find((x) => x.id === top.candidateId)!;
-                best = `${c.name} (${top.score}%)${top.lowCoverage ? ' *' : ''}`;
+                best = `${c.name} (${top.score}%)`;
+                if (matches.some((m) => m.answered > 0 && !isRanked(m))) best += ' *';
+              } else if (matches.some((m) => m.answered > 0)) {
+                best = 'Not enough information';
               }
             }
             return (
@@ -56,8 +60,8 @@ export function CheatSheet({ election, races, answers, onBack }: Props) {
         </tbody>
       </table>
       <p className="small muted">
-        * Limited information about this candidate. Matches are based on your answers and published positions;
-        the final choice is yours.
+        * At least one other candidate in this race has too little public information to rank. Matches are based on
+        your answers and published positions; the final choice is yours.
       </p>
     </section>
   );

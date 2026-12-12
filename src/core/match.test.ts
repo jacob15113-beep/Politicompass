@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { agreement, areaOptions, matchCandidate, matchRace, racesForVoter, type Answers } from './match';
+import { agreement, areaOptions, isRanked, matchCandidate, matchRace, racesForVoter, type Answers } from './match';
 import type { Election, Race } from './types';
 
 const race: Race = {
@@ -73,6 +73,45 @@ describe('matchCandidate', () => {
     expect(m.score).toBe(100);
     expect(m.answered).toBe(1);
     expect(m.lowCoverage).toBe(false);
+  });
+});
+
+describe('limited information', () => {
+  // d agrees perfectly but is known on only 1 of 3 answered statements.
+  const thinRace: Race = {
+    ...race,
+    candidates: [...race.candidates, { id: 'd', name: 'D' }],
+    statements: [
+      ...race.statements.map((s) => ({ ...s, positions: { ...s.positions, d: { stance: null, summary: 'u', sources: [] } } })),
+      {
+        id: 's3',
+        topic: 't',
+        text: 'three',
+        positions: {
+          a: { stance: -2, confidence: 'high', summary: 'x', sources: [] },
+          b: { stance: -2, confidence: 'high', summary: 'x', sources: [] },
+          c: { stance: null, summary: 'u', sources: [] },
+          d: { stance: 2, confidence: 'high', summary: 'x', sources: [] },
+        },
+      },
+    ],
+  };
+  const answers: Answers = {
+    s1: { stance: 2, importance: 2 },
+    s2: { stance: 1, importance: 2 },
+    s3: { stance: 2, importance: 2 },
+  };
+
+  it('flags candidates known on fewer than half the answered questions', () => {
+    const d = matchCandidate(thinRace, 'd', answers);
+    expect(d.score).toBe(100);
+    expect(d.lowCoverage).toBe(true);
+    expect(isRanked(d)).toBe(false);
+  });
+
+  it('ranks well-covered candidates above a limited-information candidate with a higher score', () => {
+    const order = matchRace(thinRace, answers).matches.map((m) => m.candidateId);
+    expect(order).toEqual(['a', 'b', 'd', 'c']);
   });
 });
 
